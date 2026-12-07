@@ -5,164 +5,245 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mathi & Iñigo · Regalos · Cadeaux · Opariak</title>
 <meta name="description" content="Regalos de Navidad para la casa nueva de Mathi e Iñigo · Cadeaux de Noël · Gabonetako opariak">
+<meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Mathi & Iñigo · Regalos · Cadeaux · Opariak">
 <meta property="og:description" content="Regalos de Navidad para nuestra casa nueva · Cadeaux de Noël pour notre nouvelle maison · Gabonetako opariak gure etxe berrirako">
-<meta property="og:image" content="img/estanteria-madera.webp">
+<meta property="og:image" content="img/olentzero-maridomingi.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
 :root{
-  --fondo:#FAF9F6; --blanco:#fff; --tinta:#1B1B1B; --suave:#7A7670; --linea:#E6E2DA; --acento:#A8261F;
-  --fuente:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --cream:#F6F0E4; --cream2:#EFE6D3; --ink:#141414; --red:#D7262E; --sun:#FFD21F; --pink:#FF5C93; --green:#1E9E6A; --white:#fff;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --text:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --marker:"Permanent Marker","Marker Felt","Comic Sans MS",cursive;
+  --r:22px;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--fuente);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{font-family:var(--text);font-size:1.0625rem;line-height:1.55;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
 button,input,textarea{font:inherit;color:inherit}
-h1,h2,h3,p{margin:0}
-.wrap{width:min(1180px,100% - 2rem);margin-inline:auto}
-.suave{color:var(--suave)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+section{padding-block:5rem}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.01em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.3rem);margin-bottom:1rem}
+h3{font-size:1.3rem;line-height:1.1}
+.hl{color:var(--red)}
+.kicker{font-family:var(--marker);font-size:1.25rem;color:var(--pink);display:block;margin-bottom:.6rem;transform:rotate(-1.5deg);transform-origin:left}
+.tr{opacity:.62}  /* francés y euskera */
+
+/* Ticker */
+.ticker{background:var(--ink);color:var(--sun);overflow:hidden;white-space:nowrap;font-weight:800;font-size:.95rem;letter-spacing:.02em}
+.ticker .track{display:inline-flex;gap:2.5rem;padding:.55rem 0;animation:tick 40s linear infinite}
+.ticker span::after{content:"✦";margin-left:2.5rem;color:var(--pink)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Cabecera */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--cream) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
+.brand{font-family:var(--display);font-size:1.45rem;text-decoration:none;line-height:1;display:flex;align-items:center;gap:.55rem}
+.brand i{font-style:normal;font-size:.95rem;background:var(--red);color:#fff;padding:.14em .36em .16em;border-radius:.2em;transform:rotate(-3deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:800 1.05rem var(--text);text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;background:var(--sun);color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.sm{padding:.55rem 1.1rem;font-size:.95rem;box-shadow:3px 3px 0 var(--ink)}
+.btn.ink{background:var(--ink);color:var(--sun)}
+.btn.green{background:var(--green);color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:3px 3px 0 var(--ink)}
 
 /* Portada */
-.portada{padding:3.5rem 0 2.5rem;border-bottom:1px solid var(--linea)}
-.etiqueta{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acento);font-weight:600}
-h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:.6rem 0 .8rem}
-.sub{font-size:clamp(1.05rem,2vw,1.25rem);line-height:1.4}
-.sub span{display:block}
-.sub span+span{color:var(--suave)}
-.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;font-size:.95rem}
-.intro p:not(:first-child){color:var(--suave)}
-.intro small{display:block;font-size:.7rem;letter-spacing:.12em;font-weight:600;color:var(--suave);margin-bottom:.3rem}
+.hero{padding-block:4rem 3.5rem;text-align:center}
+.hero .kicker{transform-origin:center;display:inline-block}
+.hero h1{font-size:clamp(2.8rem,8.4vw,6.6rem);line-height:.92;margin-bottom:1.4rem}
+.hero .lead{font-size:clamp(1.1rem,2.1vw,1.3rem);max-width:46rem;margin:0 auto 2rem}
+.hero .lead span{display:block}
+.hero .lead span+span{font-size:.92em;margin-top:.2rem}
+.collage{position:relative;display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:1.2rem;align-items:center;margin-top:3.5rem}
+.ph{border-radius:var(--r);overflow:hidden;border:3px solid var(--ink);background:var(--cream2);box-shadow:8px 8px 0 var(--ink)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.collage .ph:nth-child(1){aspect-ratio:4/5;transform:rotate(-3deg)}
+.collage .ph:nth-child(2){aspect-ratio:4/3.4;transform:rotate(1deg)}
+.collage .ph:nth-child(3){aspect-ratio:4/5;transform:rotate(3deg)}
+.sticker{position:absolute;z-index:2;font-family:var(--marker);font-size:1.1rem;line-height:1.1;padding:.7rem 1rem;border:2px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);text-align:center}
+.sticker.s1{bottom:-1.3rem;left:3%;background:var(--sun);transform:rotate(-5deg)}
+.sticker.s2{top:-1.4rem;left:37%;background:var(--white);transform:rotate(-4deg)}
+.sticker.s3{bottom:-1.3rem;right:4%;background:var(--pink);transform:rotate(5deg)}
 
-.personajes{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:1rem;margin-top:2.5rem}
-.personajes figure{margin:0}
-.personajes img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--linea)}
-.personajes figcaption{margin-top:.5rem;font-weight:600}
-.nota{margin-top:1rem;font-size:.9rem;color:var(--suave)}
+/* Pasos */
+.how{background:var(--sun);border-block:2px solid var(--ink);padding-block:3.5rem}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:.9rem;align-items:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:var(--ink);color:var(--sun);font-family:var(--display);font-size:1.3rem}
+.steps h3{margin-bottom:.25rem}
+.steps p{font-size:.95rem;font-weight:600}
 
-/* Lista */
-.principal{display:grid;grid-template-columns:1fr 340px;gap:2.5rem;align-items:start;padding:2.5rem 0 4rem}
-h2{font-size:1.5rem;font-weight:700;letter-spacing:-.01em}
-.cabecera-lista{margin-bottom:1.3rem}
-.cabecera-lista p{font-size:.92rem;margin-top:.25rem}
-.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.6rem 1.2rem}
-.regalo{display:flex;flex-direction:column}
-.regalo img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;background:var(--linea)}
-.regalo .fila{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-top:.7rem}
-.regalo h3{font-size:1rem;font-weight:600}
-.regalo .precio{font-weight:600;white-space:nowrap}
-.regalo .trad{font-size:.85rem;color:var(--suave);margin:.1rem 0 .7rem;flex:1}
-.boton{appearance:none;cursor:pointer;margin-top:auto;border:1px solid var(--tinta);background:transparent;border-radius:6px;padding:.55rem .8rem;font-size:.9rem;font-weight:600;transition:background .15s,color .15s}
-.boton:hover{background:var(--tinta);color:#fff}
-.boton:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
-.regalo.dentro .boton{background:var(--tinta);color:#fff}
+/* Lista + saco */
+.lista-sec{background:var(--cream2);border-bottom:2px solid var(--ink)}
+.lista-sec .sub{font-weight:600;margin-bottom:2.2rem}
+.principal{display:grid;grid-template-columns:1fr 370px;gap:2.4rem;align-items:start}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:1.8rem 1.5rem}
+.card{background:var(--white);border:3px solid var(--ink);border-radius:var(--r);overflow:hidden;box-shadow:6px 6px 0 var(--ink);display:flex;flex-direction:column;transition:transform .15s}
+.card:nth-child(3n+1){transform:rotate(-.6deg)}
+.card:nth-child(3n+2){transform:rotate(.5deg)}
+.card.dentro{box-shadow:6px 6px 0 var(--green)}
+.card .img{position:relative;aspect-ratio:1/1;overflow:hidden;border-bottom:3px solid var(--ink)}
+.card .img img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:.8rem;left:.8rem;background:var(--sun);border:2px solid var(--ink);border-radius:999px;padding:.2rem .75rem;font-weight:800;font-size:.95rem}
+.badge.libre{background:var(--pink);font-size:.82rem}
+.ok{position:absolute;right:.8rem;top:.8rem;background:var(--green);color:#fff;border:2px solid var(--ink);border-radius:999px;width:2.2rem;height:2.2rem;display:grid;place-items:center;font-weight:800}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card .body p{font-size:.9rem;font-weight:600}
+.card .body .btn{margin-top:auto;align-self:stretch;white-space:nowrap;font-size:.86rem;padding:.55rem .6rem}
+.card .body .tr+.btn{margin-top:.9rem}
 
-/* Saco */
-.saco{position:sticky;top:1rem;background:var(--blanco);border:1px solid var(--linea);border-radius:8px;padding:1.3rem}
-.saco h2{font-size:1.2rem}
-.saco .trad{font-size:.85rem;color:var(--suave)}
-.vacio{padding:1.2rem 0;font-size:.9rem;color:var(--suave)}
-.lineas{list-style:none;margin:1rem 0 0;padding:0}
-.linea{padding:.8rem 0;border-top:1px solid var(--linea)}
-.linea .arriba{display:flex;justify-content:space-between;gap:.5rem}
-.linea .nom{font-weight:600;font-size:.95rem}
-.quitar{background:none;border:0;padding:0;font-size:.8rem;color:var(--suave);cursor:pointer;text-decoration:underline}
-.quitar:hover{color:var(--acento)}
-.linea label{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.4rem;font-size:.8rem;color:var(--suave)}
-.cifra{display:flex;align-items:center;border:1px solid var(--linea);border-radius:6px;background:var(--fondo)}
-.cifra input{width:4.6rem;border:0;background:none;padding:.3rem .4rem;text-align:right;font-weight:600}
-.cifra span{padding-right:.5rem;color:var(--tinta)}
-.cifra:focus-within{border-color:var(--tinta)}
-.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--tinta);padding:.8rem 0 1rem;margin-top:.2rem}
-.total span{font-size:.85rem;color:var(--suave)}
-.total strong{font-size:1.6rem}
-.campo{display:block;margin-bottom:.8rem;font-size:.8rem;color:var(--suave)}
-.campo input,.campo textarea{display:block;width:100%;margin-top:.3rem;border:1px solid var(--linea);border-radius:6px;padding:.55rem .65rem;background:var(--fondo);font-size:1rem;color:var(--tinta);resize:vertical}
-.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--tinta)}
-.enviar{width:100%;display:flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:6px;padding:.8rem;background:#1FA855;color:#fff;font-weight:600;cursor:pointer}
-.enviar:hover{background:#1a944b}
-.enviar[disabled]{background:#C9C5BE;cursor:not-allowed}
-.pie-saco{font-size:.78rem;color:var(--suave);margin-top:.7rem;text-align:center}
+.saco{position:sticky;top:6.5rem;background:var(--white);border:3px solid var(--ink);border-radius:var(--r);overflow:hidden;box-shadow:8px 8px 0 var(--ink)}
+.saco .cab{background:var(--pink);padding:1.1rem 1.3rem;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end;gap:1rem}
+.saco .cab .tag{font-family:var(--marker);font-size:1.6rem;line-height:1}
+.saco .cab .tag small{display:block;font-family:var(--text);font-size:.85rem;font-weight:700;opacity:.75;margin-top:.25rem}
+.saco .cab .amt{font-family:var(--display);font-size:2.3rem;line-height:1;white-space:nowrap}
+.saco .cuerpo{padding:1.1rem 1.3rem 1.3rem}
+.vacio{font-weight:600;font-size:.95rem;padding:.4rem 0 1rem}
+.lineas{list-style:none;margin-bottom:1rem}
+.linea{padding:.75rem 0;border-bottom:2px dashed var(--ink)}
+.linea:first-child{padding-top:0}
+.linea .arriba{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline}
+.linea .nom{font-weight:800}
+.quitar{background:none;border:0;font-size:.8rem;font-weight:600;text-decoration:underline;cursor:pointer;opacity:.7}
+.quitar:hover{opacity:1;color:var(--red)}
+.linea label{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.35rem;font-size:.82rem;font-weight:600}
+.cifra{display:flex;align-items:center;border:2px solid var(--ink);border-radius:12px;background:var(--cream)}
+.cifra input{width:4.4rem;border:0;background:none;padding:.3rem .4rem;text-align:right;font-weight:800}
+.cifra input:focus{outline:none}
+.cifra span{padding-right:.6rem;font-weight:800}
+.fld{display:grid;gap:.3rem;margin-bottom:.8rem;font-weight:800;font-size:.88rem}
+.fld input,.fld textarea{font:600 1rem var(--text);padding:.65rem .9rem;border-radius:12px;border:2px solid var(--ink);background:var(--cream);width:100%;resize:vertical}
+.saco .btn{width:100%;margin-top:.3rem}
+.nota{font-size:.82rem;font-weight:600;text-align:center;margin-top:.9rem;opacity:.75}
 
 .flotante{display:none}
 
-footer{border-top:1px solid var(--linea);padding:2rem 0 3rem;font-size:.9rem}
-footer .gracias{font-weight:600}
-.creditos{margin-top:1rem;font-size:.72rem;color:var(--suave)}
-.creditos a{color:inherit}
+/* Pie */
+footer{background:var(--ink);color:rgba(255,255,255,.85);padding-block:3.5rem 2.5rem;text-align:center}
+footer h2{color:var(--sun);font-size:clamp(1.8rem,4vw,2.8rem)}
+footer .marker{font-family:var(--marker);color:var(--pink);font-size:1.25rem}
+.creditos{margin-top:2rem;font-size:.75rem;opacity:.6}
 
-@media (max-width:900px){
-  .intro{grid-template-columns:1fr;gap:.9rem}
+@media (max-width:980px){
   .principal{grid-template-columns:1fr}
   .saco{position:static}
-  .flotante{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:20;justify-content:space-between;background:var(--tinta);color:#fff;border:0;border-radius:8px;padding:.85rem 1.1rem;font-weight:600;cursor:pointer;transform:translateY(160%);transition:transform .25s}
+  .steps{grid-template-columns:1fr}
+  .flotante{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:30;justify-content:space-between;transform:translateY(170%)}
   .flotante.visible{transform:none}
-  body{padding-bottom:5rem}
+  body{padding-bottom:5.5rem}
 }
-@media (max-width:520px){
-  .portada{padding-top:2.2rem}
-  .personajes{gap:.5rem}
-  .personajes figcaption{font-size:.85rem}
-  .lista{grid-template-columns:1fr 1fr;gap:1.3rem .8rem}
-  .regalo .fila{flex-direction:column;gap:0}
+@media (max-width:640px){
+  section{padding-block:3.5rem}
+  .collage{grid-template-columns:1fr 1fr;gap:.8rem}
+  .collage .ph:nth-child(2){grid-column:1/-1;grid-row:1}
+  .sticker{font-size:.9rem;padding:.5rem .7rem}
+  .sticker.s2{top:-1rem;left:auto;right:6%}
+  .lista{grid-template-columns:1fr 1fr;gap:1.2rem .9rem}
+  .card{box-shadow:4px 4px 0 var(--ink);border-width:2px}
+  .card .body{padding:.8rem .8rem 1rem}
+  .card .body h3{font-size:1.05rem}
+  .card .body .btn{font-size:.8rem;padding:.5rem .5rem;white-space:normal;line-height:1.15}
+  .brand{font-size:1.1rem;white-space:nowrap}
+  .brand i{font-size:.75rem}
+  .nav .btn{white-space:nowrap}
+  .nav .btn{padding:.45rem .8rem;font-size:.85rem}
 }
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker .track{animation:none}.btn{transition:none}}
 </style>
 </head>
 <body>
 
-<header class="portada">
-  <div class="wrap">
-    <p class="etiqueta">Navidad · Noël · Eguberriak</p>
-    <h1>Mathi & Iñigo</h1>
-    <p class="sub">
-      <span lang="es">Regalos de Navidad para nuestra casa nueva</span>
-      <span lang="fr">Des cadeaux de Noël pour notre nouvelle maison</span>
-      <span lang="eu">Gabonetako opariak gure etxe berrirako</span>
-    </p>
-    <div class="intro">
-      <p lang="es"><small>ES</small>Nos hemos mudado y la casa ya está llena: estanterías, nevera, horno… y ahora toca pagarlo. Si queréis regalarnos algo, elegid una de estas cosas, o solo una parte, y mandádnoslo por WhatsApp.</p>
-      <p lang="fr"><small>FR</small>On a déménagé et la maison est déjà pleine : étagères, frigo, four… maintenant il faut tout payer. Si vous voulez nous faire un cadeau, choisissez l'un de ces objets, ou seulement une partie, et envoyez-le-nous par WhatsApp.</p>
-      <p lang="eu"><small>EU</small>Etxez aldatu gara eta etxea bete dugu dagoeneko: apalategiak, hozkailua, labea… eta orain ordaindu egin behar. Oparirik egin nahi badiguzue, aukeratu hauetako bat, edo zati bat, eta bidali WhatsApp bidez.</p>
-    </div>
-    <div class="personajes">
-      <figure><img src="img/olentzero-maridomingi.jpg" alt="Olentzero eta Mari Domingi"><figcaption>Olentzero & Mari Domingi</figcaption></figure>
-      <figure><img src="img/perenoel.jpg" alt="Père Noël"><figcaption>Père Noël</figcaption></figure>
-    </div>
-    <p class="nota">Este año traen los regalos juntos · Cette année, ils apportent les cadeaux ensemble · Aurten elkarrekin dakartzate opariak</p>
+<div class="ticker" aria-hidden="true"><div class="track">
+  <span>Zorionak</span><span>Joyeux Noël</span><span>¡Feliz Navidad!</span><span>Casa nueva · Maison neuve · Etxe berria</span><span>Mathi & Iñigo & Izpi</span>
+  <span>Zorionak</span><span>Joyeux Noël</span><span>¡Feliz Navidad!</span><span>Casa nueva · Maison neuve · Etxe berria</span><span>Mathi & Iñigo & Izpi</span>
+</div></div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">Mathi & Iñigo <i>2026</i></a>
+    <a class="btn sm" href="#saco" id="nav-saco">🎁 <span id="nav-n">0</span> · <span id="nav-total">0 €</span></a>
   </div>
 </header>
 
-<main class="wrap principal">
-  <section aria-labelledby="t-lista">
-    <div class="cabecera-lista">
-      <h2 id="t-lista">La lista · La liste · Zerrenda</h2>
-      <p class="suave">Una cosa entera o solo una parte · Un objet entier ou une partie · Gauza oso bat edo zati bat</p>
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">¡Feliz Navidad! · Joyeux Noël ! · Eguberri on!</span>
+      <h1>Regalos para la <span class="hl">casa nueva</span></h1>
+      <p class="lead">
+        <span lang="es">Nos hemos mudado y la casa ya está llena: estanterías, nevera, horno… y ahora toca pagarlo. Si queréis regalarnos algo, elegid una cosa o solo una parte.</span>
+        <span lang="fr" class="tr">On a déménagé et la maison est déjà pleine : étagères, frigo, four… maintenant il faut tout payer. Choisissez un objet, ou seulement une partie.</span>
+        <span lang="eu" class="tr">Etxez aldatu gara eta etxea bete dugu: apalategiak, hozkailua, labea… eta orain ordaindu egin behar. Aukeratu gauza bat, edo zati bat.</span>
+      </p>
+      <a class="btn" href="#lista">Ver la lista · Voir la liste · Zerrenda ikusi ↓</a>
+
+      <div class="collage">
+        <div class="ph"><img src="img/olentzero-maridomingi.jpg" alt="Olentzero eta Mari Domingi"></div>
+        <div class="ph"><img src="img/estanteria-madera.webp" alt="Estantería de madera en la casa nueva" style="object-position:50% 35%"></div>
+        <div class="ph"><img src="img/perenoel.jpg" alt="Père Noël"></div>
+        <span class="sticker s1">Olentzero &<br>Mari Domingi</span>
+        <span class="sticker s2">Este año vienen juntos<br>Ils viennent ensemble<br>Elkarrekin datoz</span>
+        <span class="sticker s3">Père Noël</span>
+      </div>
     </div>
-    <div class="lista" id="lista"></div>
   </section>
 
-  <aside class="saco" id="saco" aria-labelledby="t-saco">
-    <h2 id="t-saco">Tu saco</h2>
-    <p class="trad">Ta hotte · Zure zakua</p>
-    <p class="vacio" id="vacio">Vacío · Vide · Hutsik</p>
-    <ul class="lineas" id="lineas"></ul>
-    <div class="total"><span>Total · Guztira</span><strong id="total">0 €</strong></div>
-    <label class="campo">Nombre · Prénom · Izena<input id="nombre" autocomplete="name" maxlength="60"></label>
-    <label class="campo">Mensaje · Message · Mezua<textarea id="mensaje" rows="2" maxlength="400"></textarea></label>
-    <button type="button" class="enviar" id="enviar" disabled>
-      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
-      WhatsApp
-    </button>
-    <p class="pie-saco">Os contestamos con cómo hacerlo · On vous répond pour vous dire comment faire · Nola egin erantzungo dizuegu</p>
-  </aside>
+  <section class="how" aria-label="Cómo funciona · Comment ça marche · Nola dabil">
+    <div class="wrap">
+      <ol class="steps">
+        <li><div><h3>Elige un regalo</h3><p><span class="tr">Choisis un cadeau · Aukeratu opari bat</span></p></div></li>
+        <li><div><h3>Pon cuánto quieres dar</h3><p><span class="tr">Indique combien tu veux donner · Jarri zenbat eman nahi duzun</span></p></div></li>
+        <li><div><h3>Mándanoslo por WhatsApp</h3><p><span class="tr">Envoie-le-nous par WhatsApp · Bidali WhatsApp bidez</span></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="lista-sec" id="lista">
+    <div class="wrap">
+      <span class="kicker">La liste · Zerrenda</span>
+      <h2>La lista</h2>
+      <p class="sub">Una cosa entera o solo una parte <span class="tr">· Un objet entier ou une partie · Gauza oso bat edo zati bat</span></p>
+      <div class="principal">
+        <div class="lista" id="lista-regalos"></div>
+
+        <aside class="saco" id="saco" aria-labelledby="t-saco">
+          <div class="cab">
+            <p class="tag" id="t-saco">Tu saco<small>Ta hotte · Zure zakua</small></p>
+            <p class="amt" id="total">0 €</p>
+          </div>
+          <div class="cuerpo">
+            <p class="vacio" id="vacio">Vacío <span class="tr">· Vide · Hutsik</span></p>
+            <ul class="lineas" id="lineas"></ul>
+            <label class="fld"><span>Nombre <span class="tr">· Prénom · Izena</span></span><input id="nombre" autocomplete="name" maxlength="60"></label>
+            <label class="fld"><span>Mensaje <span class="tr">· Message · Mezua</span></span><textarea id="mensaje" rows="2" maxlength="400"></textarea></label>
+            <button type="button" class="btn green" id="enviar" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+              Enviar por WhatsApp
+            </button>
+            <p class="nota">Os contestamos con cómo hacerlo<br><span class="tr">On vous répond pour vous dire comment faire · Nola egin erantzungo dizuegu</span></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
 </main>
 
-<button type="button" class="flotante" id="flotante"><span id="flotante-txt"></span><span id="flotante-total"></span></button>
+<a class="btn ink flotante" id="flotante" href="#saco"><span>🎁 Tu saco · Ta hotte · Zakua</span><span id="flotante-total">0 €</span></a>
 
 <footer>
   <div class="wrap">
-    <p class="gracias">Gracias · Merci · Eskerrik asko</p>
-    <p class="suave">Feliz Navidad · Joyeux Noël · Eguberri on — Mathi, Iñigo & Izpi</p>
+    <h2>Eskerrik asko · Merci · Gracias</h2>
+    <p class="marker">Mathi, Iñigo & Izpi</p>
     <p class="creditos" id="creditos"></p>
   </div>
 </footer>
@@ -183,15 +264,14 @@ const REGALOS = [
   {id:"cortinas",     precio:120, img:"img/cortinas.jpg",           nombre:["Cortinas","Rideaux","Gortinak"]},
   {id:"izpi",         precio:null, sugerido:20, img:"img/izpi.webp", nombre:["Regalo para Izpi","Cadeau pour Izpi","Izpirentzako oparia"]}
 ];
-const LIBRE = "Lo que quieras · Ce que tu veux · Nahi duzuna";
 const MAX_LIBRE = 500;
 
-/* Fotos de Wikimedia Commons: [texto, autor, licencia, enlace] */
+/* Fotos de Wikimedia Commons: [qué, autor, licencia, enlace] */
 const CREDITOS = [
   ["Olentzero & Mari Domingi","Ordiziako Jakintza Ikastola","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Olentzero_mari_domingi_0002.jpg"],
   ["Père Noël","Ninaceline63","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:P%C3%A8re_No%C3%ABl_%C3%A0_Notre_Dame.jpg"],
   ["Estantería de metal","Shixart1985","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Assemble_metal_components_for_shelving_unit_in_home_workshop.jpg"],
-  ["Cortinas","Downtowngal","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Dip_dyed_linen_curtains.jpg"]
+  ["Cortinas","Nieuw","CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Gordijnen_aan_venster.JPG"]
 ];
 
 let saco = {};
@@ -204,13 +284,17 @@ const guardar = () => localStorage.setItem("regalos-saco", JSON.stringify(saco))
 const total = () => Object.values(saco).reduce((a,b)=>a+(+b||0),0);
 
 function pintarLista(){
-  $("#lista").innerHTML = REGALOS.map(r=>{
+  $("#lista-regalos").innerHTML = REGALOS.map(r=>{
     const dentro = r.id in saco;
-    return `<article class="regalo${dentro?" dentro":""}" data-id="${r.id}">
-      <img src="${r.img}" alt="${r.nombre[0]}" loading="lazy">
-      <div class="fila"><h3>${r.nombre[0]}</h3><span class="precio">${r.precio?eur(r.precio):""}</span></div>
-      <p class="trad">${r.nombre[1]} · ${r.nombre[2]}${r.precio?"":`<br>${LIBRE}`}</p>
-      <button type="button" class="boton" aria-pressed="${dentro}">${dentro?"✓ Añadido · Ajouté · Gehituta":"Añadir · Ajouter · Gehitu"}</button>
+    return `<article class="card${dentro?" dentro":""}" data-id="${r.id}">
+      <div class="img"><img src="${r.img}" alt="${r.nombre[0]}" loading="lazy">
+        <span class="badge${r.precio?"":" libre"}">${r.precio?eur(r.precio):"Lo que quieras"}</span>
+        ${dentro?'<span class="ok" aria-hidden="true">✓</span>':""}</div>
+      <div class="body">
+        <h3>${r.nombre[0]}</h3>
+        <p class="tr">${r.nombre[1]} · ${r.nombre[2]}</p>
+        <button type="button" class="btn sm${dentro?" ink":""}" aria-pressed="${dentro}">${dentro?"✓ En el saco":"Añadir · Ajouter · Gehitu"}</button>
+      </div>
     </article>`;
   }).join("");
 }
@@ -219,9 +303,9 @@ function pintarSaco(){
   const ids = REGALOS.filter(r=>r.id in saco);
   $("#vacio").hidden = ids.length>0;
   $("#lineas").innerHTML = ids.map(r=>`<li class="linea" data-id="${r.id}">
-      <div class="arriba"><span class="nom">${r.nombre[0]}</span><button type="button" class="quitar">Quitar · Retirer · Kendu</button></div>
-      <label>${r.precio?`De ${eur(r.precio)}`:"Aportación · Participation · Ekarpena"}
-        <span class="cifra"><input type="number" inputmode="decimal" min="1" max="${r.precio||MAX_LIBRE}" step="1" value="${saco[r.id]}"><span>€</span></span>
+      <div class="arriba"><span class="nom">${r.nombre[0]}</span><button type="button" class="quitar">quitar</button></div>
+      <label><span>${r.precio?`de ${eur(r.precio)}`:"Tu aportación"}</span>
+        <span class="cifra"><input type="number" inputmode="decimal" min="1" max="${r.precio||MAX_LIBRE}" step="1" value="${saco[r.id]}" aria-label="${r.nombre[0]}"><span>€</span></span>
       </label></li>`).join("");
   actualizarTotal();
 }
@@ -229,9 +313,10 @@ function pintarSaco(){
 function actualizarTotal(){
   const n = Object.keys(saco).length, tot = total();
   $("#total").textContent = eur(tot);
+  $("#nav-n").textContent = n;
+  $("#nav-total").textContent = eur(tot);
   $("#enviar").disabled = n===0 || tot<=0;
   $("#flotante").classList.toggle("visible", n>0);
-  $("#flotante-txt").textContent = `Saco · Hotte · Zakua (${n})`;
   $("#flotante-total").textContent = eur(tot);
 }
 
@@ -241,8 +326,8 @@ function alternar(id){
   guardar(); pintarLista(); pintarSaco();
 }
 
-$("#lista").addEventListener("click", e=>{
-  const b = e.target.closest(".boton"); if (b) alternar(b.closest(".regalo").dataset.id);
+$("#lista-regalos").addEventListener("click", e=>{
+  const b = e.target.closest(".btn"); if (b) alternar(b.closest(".card").dataset.id);
 });
 $("#lineas").addEventListener("click", e=>{
   if (e.target.closest(".quitar")) alternar(e.target.closest(".linea").dataset.id);
@@ -260,7 +345,6 @@ $("#lineas").addEventListener("change", e=>{
   saco[id] = v; e.target.value = v;
   guardar(); actualizarTotal();
 });
-$("#flotante").addEventListener("click", ()=>$("#saco").scrollIntoView({behavior:"smooth"}));
 
 $("#enviar").addEventListener("click", ()=>{
   const nombre = $("#nombre").value.trim(), msg = $("#mensaje").value.trim();
@@ -277,10 +361,8 @@ $("#enviar").addEventListener("click", ()=>{
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
 });
 
-if (CREDITOS.length) {
-  $("#creditos").innerHTML = "Fotos (Wikimedia Commons): " + CREDITOS.map(([que,autor,lic,url])=>
-    `${que}: <a href="${url}" rel="noopener">${autor}</a>, ${lic}`).join(" · ");
-}
+$("#creditos").innerHTML = "Fotos (Wikimedia Commons): " + CREDITOS.map(([que,autor,lic,url])=>
+  `${que}: <a href="${url}" rel="noopener">${autor}</a>, ${lic}`).join(" · ");
 
 pintarLista(); pintarSaco();
 </script>
