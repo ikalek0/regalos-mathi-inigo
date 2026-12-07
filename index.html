@@ -3,472 +3,196 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Regalos · Cadeaux · Opariak — Mathi & Iñigo</title>
-<meta name="description" content="Olentzero, Mari Domingi eta Père Noël · Mathi & Iñigo">
-<meta property="og:title" content="Regalos · Cadeaux · Opariak — Mathi & Iñigo">
-<meta property="og:description" content="Olentzero, Mari Domingi eta Père Noël · Mathi & Iñigo">
+<title>Mathi & Iñigo · Regalos · Cadeaux · Opariak</title>
+<meta name="description" content="Regalos de Navidad para la casa nueva de Mathi e Iñigo · Cadeaux de Noël · Gabonetako opariak">
+<meta property="og:title" content="Mathi & Iñigo · Regalos · Cadeaux · Opariak">
+<meta property="og:description" content="Regalos de Navidad para nuestra casa nueva · Cadeaux de Noël pour notre nouvelle maison · Gabonetako opariak gure etxe berrirako">
 <meta property="og:image" content="img/estanteria-madera.webp">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --noche:#16233F; --noche2:#22325A; --papel:#FBF6EC; --papel2:#F2E9D8; --tinta:#1D1A17; --gris:#6B635A;
-  --rojo:#C8312B; --rojo2:#E2483F; --verde:#1F6B4A; --verde2:#2E8A61; --oro:#E9B949; --blanco:#fff;
-  --display:"Fraunces",Georgia,serif; --texto:"Nunito","Helvetica Neue",Arial,sans-serif; --mano:"Caveat",cursive;
-  --radio:18px; --sombra:0 2px 0 rgba(29,26,23,.08),0 10px 30px -12px rgba(29,26,23,.25);
+  --fondo:#FAF9F6; --blanco:#fff; --tinta:#1B1B1B; --suave:#7A7670; --linea:#E6E2DA; --acento:#A8261F;
+  --fuente:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--texto);font-size:1.02rem;line-height:1.5;-webkit-font-smoothing:antialiased}
-img,svg{display:block;max-width:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--fuente);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 button,input,textarea{font:inherit;color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;margin:0;text-wrap:balance}
-p{margin:0}
-.wrap{width:min(1240px,100% - 2rem);margin-inline:auto}
-.mano{font-family:var(--mano);font-weight:700}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1180px,100% - 2rem);margin-inline:auto}
+.suave{color:var(--suave)}
 
-/* ---------- Cabecera / portada ---------- */
-.hero{position:relative;background:radial-gradient(120% 90% at 50% 0%,var(--noche2),var(--noche) 70%);color:var(--papel);overflow:hidden;padding:1rem 0 0}
-.nieve{position:absolute;inset:0;pointer-events:none;background-image:
-  radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent 51%),
-  radial-gradient(1.5px 1.5px at 90px 80px,#fff 50%,transparent 51%),
-  radial-gradient(2.5px 2.5px at 150px 20px,#ffffffcc 50%,transparent 51%),
-  radial-gradient(1.5px 1.5px at 200px 120px,#fff 50%,transparent 51%),
-  radial-gradient(2px 2px at 60px 150px,#ffffffaa 50%,transparent 51%);
-  background-size:230px 180px;animation:nieva 18s linear infinite;opacity:.8}
-@keyframes nieva{to{background-position:0 180px,0 180px,0 180px,0 180px,0 180px}}
-@media (prefers-reduced-motion:reduce){.nieve{animation:none}}
-.barra{position:relative;display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.firma{font-family:var(--mano);font-size:1.6rem;color:var(--oro)}
-.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;padding-top:clamp(1.5rem,4vw,3rem)}
-.saludo{font-family:var(--mano);font-size:clamp(1.6rem,3vw,2.2rem);color:var(--oro);transform:rotate(-2deg);transform-origin:left;display:inline-block}
-.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);margin:.4rem 0 1rem;letter-spacing:-.01em}
-.hero h1 em{font-style:normal;color:var(--rojo2)}
-.hero .lead{font-size:clamp(1.05rem,1.8vw,1.22rem);max-width:36rem;opacity:.92}
-.pasos{list-style:none;margin:1.6rem 0 2.4rem;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
-.pasos li{display:flex;align-items:center;gap:.5rem;background:#ffffff12;border:1px solid #ffffff26;border-radius:99px;padding:.4rem .9rem .4rem .45rem;font-weight:600;font-size:.95rem}
-.pasos b{display:grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--oro);color:var(--noche);font-size:.85rem}
-.trio{display:flex;justify-content:center;align-items:end;gap:clamp(.2rem,1.5vw,1rem);margin:0}
-.trio figure{margin:0;text-align:center}
-.trio svg{width:clamp(90px,13vw,170px);height:auto;filter:drop-shadow(0 8px 10px #0005)}
-.trio figure:nth-child(2) svg{width:clamp(100px,14.5vw,190px)}
-.trio figcaption{font-family:var(--mano);font-size:clamp(1.1rem,1.8vw,1.45rem);color:var(--oro);margin:.2rem 0 .3rem}
-.suelo{position:relative;height:46px;background:var(--papel);margin-top:-2px;clip-path:ellipse(70% 100% at 50% 100%)}
-.equipo{text-align:center;font-weight:600;opacity:.85;font-size:.95rem;padding:.4rem 0 1rem}
+/* Portada */
+.portada{padding:3.5rem 0 2.5rem;border-bottom:1px solid var(--linea)}
+.etiqueta{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acento);font-weight:600}
+h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:.6rem 0 .8rem}
+.sub{font-size:clamp(1.05rem,2vw,1.25rem);line-height:1.4}
+.sub span{display:block}
+.sub span+span{color:var(--suave)}
+.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;font-size:.95rem}
+.intro p:not(:first-child){color:var(--suave)}
+.intro small{display:block;font-size:.7rem;letter-spacing:.12em;font-weight:600;color:var(--suave);margin-bottom:.3rem}
 
-/* ---------- Contenido ---------- */
-.principal{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:start;padding:1.5rem 0 4rem}
-.titulo-sec{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap}
-.titulo-sec h2{font-size:clamp(1.7rem,3vw,2.3rem)}
-.titulo-sec p{color:var(--gris)}
-.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
-.regalo{background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column;border:2px solid transparent;transition:border-color .2s,transform .2s}
-.regalo.en-saco{border-color:var(--verde2)}
-.regalo:hover{transform:translateY(-2px)}
-.marco{position:relative;aspect-ratio:4/3.4;background:var(--papel2);overflow:hidden}
-.marco img{width:100%;height:100%;object-fit:cover}
-.marco svg.ilu{width:100%;height:100%}
-.precio{position:absolute;top:.7rem;right:.7rem;background:var(--rojo);color:#fff;font-family:var(--display);font-weight:800;font-size:1.15rem;padding:.2rem .7rem;border-radius:99px;box-shadow:0 3px 0 #0002}
-.precio.libre{background:var(--verde);font-family:var(--texto);font-size:.85rem;padding:.35rem .7rem}
-.lazo{position:absolute;left:0;bottom:.8rem;background:var(--verde2);color:#fff;font-weight:800;font-size:.8rem;padding:.25rem .7rem .25rem .6rem;border-radius:0 99px 99px 0;opacity:0;transform:translateX(-100%);transition:.25s}
-.regalo.en-saco .lazo{opacity:1;transform:none}
-.cuerpo{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
-.cuerpo h3{font-size:1.3rem}
-.cuerpo p.desc{color:var(--gris);font-size:.95rem;flex:1}
-.portador{display:flex;align-items:center;gap:.45rem;font-size:.85rem;font-weight:600;color:var(--gris)}
-.portador svg{width:28px;height:28px;border-radius:50%;background:var(--papel2)}
-.boton{appearance:none;border:0;cursor:pointer;border-radius:12px;padding:.7rem 1rem;font-weight:800;background:var(--rojo);color:#fff;box-shadow:0 3px 0 #8e1f1a;transition:transform .1s,box-shadow .1s,background .2s;display:inline-flex;align-items:center;justify-content:center;gap:.45rem}
-.boton:hover{background:var(--rojo2)}
-.boton:active{transform:translateY(2px);box-shadow:0 1px 0 #8e1f1a}
-.boton:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
-.regalo.en-saco .boton{background:var(--verde);box-shadow:0 3px 0 #11432d}
-.regalo.en-saco .boton:hover{background:var(--verde2)}
+.personajes{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:1rem;margin-top:2.5rem}
+.personajes figure{margin:0}
+.personajes img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--linea)}
+.personajes figcaption{margin-top:.5rem;font-weight:600}
+.nota{margin-top:1rem;font-size:.9rem;color:var(--suave)}
 
-/* ---------- Saco (checkout) ---------- */
-.saco{position:sticky;top:1rem;background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);overflow:hidden}
-.saco-cab{background:var(--verde);color:#fff;padding:1rem 1.2rem;display:flex;align-items:center;gap:.7rem}
-.saco-cab svg{width:40px;height:40px;flex:none}
-.saco-cab h2{font-size:1.45rem}
-.saco-cab p{font-size:.85rem;opacity:.85}
-.saco-cuerpo{padding:1rem 1.2rem 1.2rem}
-.vacio{text-align:center;color:var(--gris);padding:1rem 0 1.2rem;font-size:.95rem}
-.vacio .mano{display:block;font-size:1.5rem;color:var(--verde);margin-bottom:.2rem}
-.lineas{list-style:none;margin:0 0 .8rem;padding:0;display:flex;flex-direction:column;gap:.7rem;max-height:46vh;overflow:auto}
-.linea{display:grid;grid-template-columns:1fr auto;gap:.3rem .6rem;padding-bottom:.7rem;border-bottom:1px dashed #d9cfbd}
-.linea .nom{font-weight:800}
-.linea .quitar{background:none;border:0;color:var(--gris);cursor:pointer;font-size:.8rem;text-decoration:underline;justify-self:end;padding:0}
-.linea .quitar:hover{color:var(--rojo)}
-.linea label{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--gris)}
-.cifra{display:flex;align-items:center;border:1.5px solid #d9cfbd;border-radius:10px;overflow:hidden;background:var(--papel)}
-.cifra input{width:4.8rem;border:0;background:none;padding:.35rem .4rem;text-align:right;font-weight:800;color:var(--tinta)}
-.cifra span{padding:0 .5rem 0 .1rem;font-weight:800}
-.cifra:focus-within{border-color:var(--verde2)}
-.total{display:flex;justify-content:space-between;align-items:baseline;padding:.6rem 0 1rem;border-top:2px solid var(--tinta)}
-.total span{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem}
-.total strong{font-family:var(--display);font-size:2rem;color:var(--rojo)}
-.campo{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem;font-size:.85rem;font-weight:700}
-.campo input,.campo textarea{border:1.5px solid #d9cfbd;border-radius:10px;padding:.6rem .7rem;background:var(--papel);font-weight:400;font-size:1rem;resize:vertical}
-.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--verde2)}
-.whatsapp{width:100%;background:#1FA855;box-shadow:0 3px 0 #127436;font-size:1.05rem;padding:.85rem}
-.whatsapp:hover{background:#25C063}
-.whatsapp[disabled]{background:#b9b2a7;box-shadow:0 3px 0 #8b857c;cursor:not-allowed}
-.nota-saco{font-size:.8rem;color:var(--gris);margin-top:.7rem;text-align:center}
+/* Lista */
+.principal{display:grid;grid-template-columns:1fr 340px;gap:2.5rem;align-items:start;padding:2.5rem 0 4rem}
+h2{font-size:1.5rem;font-weight:700;letter-spacing:-.01em}
+.cabecera-lista{margin-bottom:1.3rem}
+.cabecera-lista p{font-size:.92rem;margin-top:.25rem}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.6rem 1.2rem}
+.regalo{display:flex;flex-direction:column}
+.regalo img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;background:var(--linea)}
+.regalo .fila{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-top:.7rem}
+.regalo h3{font-size:1rem;font-weight:600}
+.regalo .precio{font-weight:600;white-space:nowrap}
+.regalo .trad{font-size:.85rem;color:var(--suave);margin:.1rem 0 .7rem;flex:1}
+.boton{appearance:none;cursor:pointer;margin-top:auto;border:1px solid var(--tinta);background:transparent;border-radius:6px;padding:.55rem .8rem;font-size:.9rem;font-weight:600;transition:background .15s,color .15s}
+.boton:hover{background:var(--tinta);color:#fff}
+.boton:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+.regalo.dentro .boton{background:var(--tinta);color:#fff}
+
+/* Saco */
+.saco{position:sticky;top:1rem;background:var(--blanco);border:1px solid var(--linea);border-radius:8px;padding:1.3rem}
+.saco h2{font-size:1.2rem}
+.saco .trad{font-size:.85rem;color:var(--suave)}
+.vacio{padding:1.2rem 0;font-size:.9rem;color:var(--suave)}
+.lineas{list-style:none;margin:1rem 0 0;padding:0}
+.linea{padding:.8rem 0;border-top:1px solid var(--linea)}
+.linea .arriba{display:flex;justify-content:space-between;gap:.5rem}
+.linea .nom{font-weight:600;font-size:.95rem}
+.quitar{background:none;border:0;padding:0;font-size:.8rem;color:var(--suave);cursor:pointer;text-decoration:underline}
+.quitar:hover{color:var(--acento)}
+.linea label{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.4rem;font-size:.8rem;color:var(--suave)}
+.cifra{display:flex;align-items:center;border:1px solid var(--linea);border-radius:6px;background:var(--fondo)}
+.cifra input{width:4.6rem;border:0;background:none;padding:.3rem .4rem;text-align:right;font-weight:600}
+.cifra span{padding-right:.5rem;color:var(--tinta)}
+.cifra:focus-within{border-color:var(--tinta)}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--tinta);padding:.8rem 0 1rem;margin-top:.2rem}
+.total span{font-size:.85rem;color:var(--suave)}
+.total strong{font-size:1.6rem}
+.campo{display:block;margin-bottom:.8rem;font-size:.8rem;color:var(--suave)}
+.campo input,.campo textarea{display:block;width:100%;margin-top:.3rem;border:1px solid var(--linea);border-radius:6px;padding:.55rem .65rem;background:var(--fondo);font-size:1rem;color:var(--tinta);resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--tinta)}
+.enviar{width:100%;display:flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:6px;padding:.8rem;background:#1FA855;color:#fff;font-weight:600;cursor:pointer}
+.enviar:hover{background:#1a944b}
+.enviar[disabled]{background:#C9C5BE;cursor:not-allowed}
+.pie-saco{font-size:.78rem;color:var(--suave);margin-top:.7rem;text-align:center}
+
 .flotante{display:none}
 
-footer{background:var(--noche);color:var(--papel);text-align:center;padding:2.2rem 1rem 2.6rem}
-footer .mano{font-size:2rem;color:var(--oro)}
-footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
+footer{border-top:1px solid var(--linea);padding:2rem 0 3rem;font-size:.9rem}
+footer .gracias{font-weight:600}
+.creditos{margin-top:1rem;font-size:.72rem;color:var(--suave)}
+.creditos a{color:inherit}
 
-@media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr}
-  .trio{order:-1}
+@media (max-width:900px){
+  .intro{grid-template-columns:1fr;gap:.9rem}
   .principal{grid-template-columns:1fr}
   .saco{position:static}
-  .flotante{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:20;justify-content:space-between;background:var(--verde);color:#fff;border:0;border-radius:99px;padding:.85rem 1.3rem;font-weight:800;box-shadow:0 10px 24px -8px #0008;cursor:pointer;transform:translateY(160%);transition:transform .25s}
+  .flotante{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:20;justify-content:space-between;background:var(--tinta);color:#fff;border:0;border-radius:8px;padding:.85rem 1.1rem;font-weight:600;cursor:pointer;transform:translateY(160%);transition:transform .25s}
   .flotante.visible{transform:none}
   body{padding-bottom:5rem}
 }
-/* ---------- Trilingüe ---------- */
-.l{display:block}
-.l.fr{font-style:italic}
-.tri-tag{display:inline-block;font-family:var(--texto);font-style:normal;font-weight:800;font-size:.62em;letter-spacing:.08em;vertical-align:.18em;margin-right:.45em;padding:.05em .4em;border-radius:5px;border:1.5px solid currentColor;opacity:.7}
-.hero .l.fr{color:#BFD0F5}.hero .l.eu{color:var(--oro)}
-main .l.fr,footer .l.fr{color:#35589A}main .l.eu{color:var(--verde)}
-footer .l.fr{color:#BFD0F5}footer .l.eu{color:var(--oro)}
-.hero h1 .l.es{font-size:1em}
-.hero h1 .l.fr,.hero h1 .l.eu{font-size:.46em;line-height:1.1;margin-top:.35em;font-weight:600}
-.hero h1 .l.fr em,.hero h1 .l.eu em{color:inherit;text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.12em}
-.hero .lead .l+.l{margin-top:.6rem}
-.hero .lead .l.fr,.hero .lead .l.eu{font-size:.93em}
-.pasos li{flex-direction:row;align-items:flex-start;border-radius:16px;padding:.5rem .9rem .5rem .5rem}
-.pasos li .l{font-size:.9rem;line-height:1.3}
-.pasos li .l.fr,.pasos li .l.eu{font-size:.8rem;font-weight:600}
-.equipo .l{line-height:1.35}
-.equipo .l.fr,.equipo .l.eu{font-size:.88rem}
-.titulo-sec h2 .sep{color:var(--rojo);margin:0 .15em}
-.titulo-sec p .l{font-size:.92rem}
-.cuerpo h3 .l.fr,.cuerpo h3 .l.eu{font-size:.72em;font-weight:600;line-height:1.15;margin-top:.15em}
-.cuerpo p.desc .l{font-size:.9rem;line-height:1.38}
-.cuerpo p.desc .l+.l{margin-top:.3rem}
-.portador .quien{display:flex;flex-direction:column;line-height:1.2}
-.portador .quien .l{font-size:.75rem}
-.boton .multi{display:flex;flex-direction:column;line-height:1.15;text-align:center}
-.boton .multi small{font-weight:600;font-size:.78em;opacity:.88}
-.saco-cab .l{line-height:1.15}
-.saco-cab h2 .l.fr,.saco-cab h2 .l.eu{font-size:.62em;font-weight:600}
-.saco-cab h2 .l.fr,.saco-cab h2 .l.eu,.saco-cab p .l{color:#fff!important;opacity:.85}
-.vacio .l{font-size:.9rem}
-.linea .nom .l.fr,.linea .nom .l.eu{font-size:.78rem;font-weight:600}
-.linea label .l{font-size:.75rem;line-height:1.2}
-.total span .l{line-height:1.25}
-.campo .l{line-height:1.25}
-.campo .l.fr,.campo .l.eu{font-size:.78rem;font-weight:600}
-.nota-saco .l+.l{margin-top:.2rem}
-.firma{font-size:1.8rem}
-footer p .l{line-height:1.5}
+@media (max-width:520px){
+  .portada{padding-top:2.2rem}
+  .personajes{gap:.5rem}
+  .personajes figcaption{font-size:.85rem}
+  .lista{grid-template-columns:1fr 1fr;gap:1.3rem .8rem}
+  .regalo .fila{flex-direction:column;gap:0}
+}
 </style>
 </head>
 <body>
 
-<!-- ======= Personajes y dibujos (SVG reutilizables) ======= -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <!-- Olentzero -->
-    <symbol id="olentzero" viewBox="0 0 120 160">
-      <ellipse cx="60" cy="155" rx="42" ry="5" fill="#0003"/>
-      <!-- saco -->
-      <path d="M86 70c14-2 26 10 24 30-2 18-12 26-22 26-8 0-12-6-12-16 0-16 0-38 10-40z" fill="#B8925A" stroke="#6E5430" stroke-width="2"/>
-      <path d="M88 72c4-6 10-8 14-6" stroke="#6E5430" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <!-- cuerpo: brusa negra -->
-      <path d="M26 152c-2-30 2-62 34-64 32 2 36 34 34 64z" fill="#24252B"/>
-      <path d="M60 88v64" stroke="#3A3C44" stroke-width="2"/>
-      <!-- faja -->
-      <rect x="27" y="118" width="66" height="9" rx="3" fill="#C8312B"/>
-      <!-- pantalón/abarcas -->
-      <rect x="38" y="146" width="16" height="8" rx="3" fill="#6E5430"/><rect x="66" y="146" width="16" height="8" rx="3" fill="#6E5430"/>
-      <!-- brazos -->
-      <path d="M30 100c-8 10-10 22-6 30" stroke="#24252B" stroke-width="11" fill="none" stroke-linecap="round"/>
-      <circle cx="24" cy="132" r="6" fill="#E8B48E"/>
-      <path d="M90 100c6 4 8 8 8 14" stroke="#24252B" stroke-width="11" fill="none" stroke-linecap="round"/>
-      <!-- cabeza -->
-      <circle cx="60" cy="56" r="25" fill="#EFC09A"/>
-      <!-- barba (de carbonero, oscura) -->
-      <path d="M36 56c0 22 10 36 24 36s24-14 24-36c-4 8-10 12-14 12H50c-4 0-10-4-14-12z" fill="#3C3430"/>
-      <path d="M48 68c4-4 20-4 24 0-6 4-18 4-24 0z" fill="#2A2420"/>
-      <circle cx="51" cy="52" r="2.6" fill="#1D1A17"/><circle cx="69" cy="52" r="2.6" fill="#1D1A17"/>
-      <circle cx="44" cy="60" r="4.5" fill="#E07A6B" opacity=".55"/><circle cx="76" cy="60" r="4.5" fill="#E07A6B" opacity=".55"/>
-      <ellipse cx="60" cy="60" rx="4.5" ry="3.6" fill="#D98B6E"/>
-      <!-- pipa -->
-      <path d="M66 74l14 4" stroke="#5A3A22" stroke-width="3" stroke-linecap="round"/>
-      <rect x="78" y="70" width="8" height="10" rx="2" fill="#5A3A22"/>
-      <path d="M84 66c2-4-2-6 0-10M88 62c2-4-2-6 0-10" stroke="#fff" stroke-width="1.6" fill="none" opacity=".6" stroke-linecap="round"/>
-      <!-- txapela -->
-      <ellipse cx="60" cy="34" rx="30" ry="9" fill="#1B1C22"/>
-      <path d="M32 34c4-12 18-16 28-16s24 4 28 16c-10 4-46 4-56 0z" fill="#1B1C22"/>
-      <rect x="58.5" y="14" width="3" height="6" rx="1.5" fill="#1B1C22"/>
-    </symbol>
-
-    <!-- Mari Domingi -->
-    <symbol id="maridomingi" viewBox="0 0 120 160">
-      <ellipse cx="60" cy="155" rx="40" ry="5" fill="#0003"/>
-      <!-- falda -->
-      <path d="M24 152l10-56h52l10 56z" fill="#1F6B4A"/>
-      <path d="M26 142h68" stroke="#E9B949" stroke-width="3"/>
-      <path d="M28 132h64" stroke="#C8312B" stroke-width="3"/>
-      <!-- delantal -->
-      <path d="M44 98h32l4 46H40z" fill="#FBF6EC"/>
-      <path d="M44 98h32" stroke="#C8312B" stroke-width="3"/>
-      <!-- blusa y chal -->
-      <path d="M34 100c0-14 10-22 26-22s26 8 26 22z" fill="#FBF6EC"/>
-      <path d="M34 92c8 10 18 14 26 14s18-4 26-14l-4-8c-6 6-14 10-22 10s-16-4-22-10z" fill="#C8312B"/>
-      <!-- brazo con cesta -->
-      <path d="M86 96c6 8 8 16 6 24" stroke="#FBF6EC" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <path d="M80 118c0-10 24-10 24 0" stroke="#8A6238" stroke-width="3" fill="none"/>
-      <path d="M78 118h28l-3 16H81z" fill="#B8925A" stroke="#8A6238" stroke-width="2"/>
-      <path d="M82 124h22M83 129h20" stroke="#8A6238" stroke-width="1.5"/>
-      <circle cx="86" cy="116" r="3.5" fill="#C8312B"/><circle cx="93" cy="115" r="3.5" fill="#E9B949"/><circle cx="99" cy="116" r="3.5" fill="#C8312B"/>
-      <path d="M34 98c-6 8-8 16-6 22" stroke="#FBF6EC" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <circle cx="28" cy="122" r="5.5" fill="#EFC09A"/>
-      <!-- cabeza -->
-      <circle cx="60" cy="56" r="23" fill="#EFC09A"/>
-      <!-- trenza -->
-      <path d="M80 60c6 8 6 18 2 26" stroke="#5A3A22" stroke-width="7" fill="none" stroke-linecap="round"/>
-      <circle cx="82" cy="88" r="3.5" fill="#C8312B"/>
-      <circle cx="51" cy="56" r="2.5" fill="#1D1A17"/><circle cx="69" cy="56" r="2.5" fill="#1D1A17"/>
-      <circle cx="46" cy="64" r="4.5" fill="#E07A6B" opacity=".55"/><circle cx="74" cy="64" r="4.5" fill="#E07A6B" opacity=".55"/>
-      <path d="M53 68c4 4 10 4 14 0" stroke="#9A4A3A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-      <!-- pañuelo -->
-      <path d="M34 54c0-18 12-30 26-30s26 12 26 30c-6-10-14-16-26-16S40 44 34 54z" fill="#C8312B"/>
-      <path d="M80 44c6 2 10 6 10 12-6 0-10-4-12-8z" fill="#C8312B"/>
-      <circle cx="48" cy="34" r="1.8" fill="#fff"/><circle cx="60" cy="30" r="1.8" fill="#fff"/><circle cx="72" cy="34" r="1.8" fill="#fff"/><circle cx="54" cy="40" r="1.8" fill="#fff"/><circle cx="67" cy="40" r="1.8" fill="#fff"/>
-    </symbol>
-
-    <!-- Père Noël -->
-    <symbol id="perenoel" viewBox="0 0 120 160">
-      <ellipse cx="60" cy="155" rx="44" ry="5" fill="#0003"/>
-      <path d="M20 152c-2-34 6-64 40-64s42 30 40 64z" fill="#C8312B"/>
-      <path d="M60 92v60" stroke="#fff" stroke-width="7"/>
-      <rect x="21" y="118" width="78" height="10" rx="3" fill="#1D1A17"/>
-      <rect x="53" y="116" width="14" height="14" rx="2" fill="none" stroke="#E9B949" stroke-width="3"/>
-      <rect x="34" y="146" width="20" height="9" rx="4" fill="#1D1A17"/><rect x="66" y="146" width="20" height="9" rx="4" fill="#1D1A17"/>
-      <path d="M24 100c-8 8-10 20-6 28" stroke="#C8312B" stroke-width="12" fill="none" stroke-linecap="round"/>
-      <circle cx="18" cy="130" r="7" fill="#1D1A17"/>
-      <path d="M96 100c8 8 10 20 6 28" stroke="#C8312B" stroke-width="12" fill="none" stroke-linecap="round"/>
-      <circle cx="102" cy="130" r="7" fill="#1D1A17"/>
-      <circle cx="60" cy="58" r="24" fill="#F2C7A5"/>
-      <path d="M34 58c0 26 12 40 26 40s26-14 26-40c-4 8-12 14-18 14H52c-6 0-14-6-18-14z" fill="#fff"/>
-      <path d="M46 72c4-5 10-5 14-1 4-4 10-4 14 1-6 3-22 3-28 0z" fill="#fff" stroke="#E5E0D8" stroke-width="1.5"/>
-      <circle cx="51" cy="55" r="2.6" fill="#1D1A17"/><circle cx="69" cy="55" r="2.6" fill="#1D1A17"/>
-      <circle cx="44" cy="63" r="4.5" fill="#E07A6B" opacity=".6"/><circle cx="76" cy="63" r="4.5" fill="#E07A6B" opacity=".6"/>
-      <ellipse cx="60" cy="63" rx="5" ry="4" fill="#E0907A"/>
-      <path d="M46 48c3-3 7-3 10 0M64 48c3-3 7-3 10 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <path d="M36 42c2-18 14-30 30-28 14 2 22 12 30 28-4-2-8-2-10 0-6-8-14-12-22-12-12 0-22 6-28 12z" fill="#C8312B"/>
-      <rect x="33" y="38" width="56" height="10" rx="5" fill="#fff"/>
-      <circle cx="98" cy="44" r="7" fill="#fff"/>
-    </symbol>
-
-    <!-- Saco (para el checkout) -->
-    <symbol id="saco" viewBox="0 0 48 48">
-      <path d="M12 18c-4 6-6 14-4 20 2 6 8 8 16 8s14-2 16-8c2-6 0-14-4-20z" fill="#E9B949" stroke="#fff" stroke-width="2"/>
-      <path d="M14 18c2-4 6-8 10-8s8 4 10 8z" fill="#E9B949" stroke="#fff" stroke-width="2"/>
-      <path d="M14 18h20" stroke="#C8312B" stroke-width="3" stroke-linecap="round"/>
-      <path d="M24 10l-4-6M24 10l4-6" stroke="#C8312B" stroke-width="2.5" stroke-linecap="round"/>
-    </symbol>
-  </defs>
-</svg>
-
-<header class="hero">
-  <div class="nieve" aria-hidden="true"></div>
+<header class="portada">
   <div class="wrap">
-    <div class="barra"><span class="firma">Mathi & Iñigo</span></div>
-    <div class="hero-grid">
-      <div>
-        <span class="saludo">¡Feliz Navidad! · Joyeux Noël ! · Eguberri on!</span>
-        <h1 data-t="titulo"></h1>
-        <div class="lead" data-t="lead"></div>
-        <ol class="pasos">
-          <li><b>1</b><span data-t="paso1"></span></li>
-          <li><b>2</b><span data-t="paso2"></span></li>
-          <li><b>3</b><span data-t="paso3"></span></li>
-        </ol>
-      </div>
-      <div>
-        <div class="trio">
-          <figure><svg viewBox="0 0 120 160" role="img" aria-label="Olentzero"><use href="#olentzero"/></svg><figcaption>Olentzero</figcaption></figure>
-          <figure><svg viewBox="0 0 120 160" role="img" aria-label="Père Noël"><use href="#perenoel"/></svg><figcaption>Père Noël</figcaption></figure>
-          <figure><svg viewBox="0 0 120 160" role="img" aria-label="Mari Domingi"><use href="#maridomingi"/></svg><figcaption>Mari Domingi</figcaption></figure>
-        </div>
-        <div class="equipo" data-t="equipo"></div>
-      </div>
+    <p class="etiqueta">Navidad · Noël · Eguberriak</p>
+    <h1>Mathi & Iñigo</h1>
+    <p class="sub">
+      <span lang="es">Regalos de Navidad para nuestra casa nueva</span>
+      <span lang="fr">Des cadeaux de Noël pour notre nouvelle maison</span>
+      <span lang="eu">Gabonetako opariak gure etxe berrirako</span>
+    </p>
+    <div class="intro">
+      <p lang="es"><small>ES</small>Nos hemos mudado y la casa ya está llena: estanterías, nevera, horno… y ahora toca pagarlo. Si queréis regalarnos algo, elegid una de estas cosas, o solo una parte, y mandádnoslo por WhatsApp.</p>
+      <p lang="fr"><small>FR</small>On a déménagé et la maison est déjà pleine : étagères, frigo, four… maintenant il faut tout payer. Si vous voulez nous faire un cadeau, choisissez l'un de ces objets, ou seulement une partie, et envoyez-le-nous par WhatsApp.</p>
+      <p lang="eu"><small>EU</small>Etxez aldatu gara eta etxea bete dugu dagoeneko: apalategiak, hozkailua, labea… eta orain ordaindu egin behar. Oparirik egin nahi badiguzue, aukeratu hauetako bat, edo zati bat, eta bidali WhatsApp bidez.</p>
     </div>
+    <div class="personajes">
+      <figure><img src="img/olentzero-maridomingi.jpg" alt="Olentzero eta Mari Domingi"><figcaption>Olentzero & Mari Domingi</figcaption></figure>
+      <figure><img src="img/perenoel.jpg" alt="Père Noël"><figcaption>Père Noël</figcaption></figure>
+    </div>
+    <p class="nota">Este año traen los regalos juntos · Cette année, ils apportent les cadeaux ensemble · Aurten elkarrekin dakartzate opariak</p>
   </div>
-  <div class="suelo" aria-hidden="true"></div>
 </header>
 
 <main class="wrap principal">
   <section aria-labelledby="t-lista">
-    <div class="titulo-sec">
-      <h2 id="t-lista">La lista<span class="sep">·</span>La liste<span class="sep">·</span>Zerrenda</h2>
-      <p data-t="listaSub"></p>
+    <div class="cabecera-lista">
+      <h2 id="t-lista">La lista · La liste · Zerrenda</h2>
+      <p class="suave">Una cosa entera o solo una parte · Un objet entier ou une partie · Gauza oso bat edo zati bat</p>
     </div>
     <div class="lista" id="lista"></div>
   </section>
 
   <aside class="saco" id="saco" aria-labelledby="t-saco">
-    <div class="saco-cab">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#saco"/></svg>
-      <div><h2 id="t-saco" data-t="sacoTitulo"></h2></div>
-    </div>
-    <div class="saco-cuerpo">
-      <div class="vacio" id="vacio"><span class="mano">¡Vacío! · Vide ! · Hutsik!</span><span data-t="vacio"></span></div>
-      <ul class="lineas" id="lineas"></ul>
-      <div class="total"><span>Total · Guztira</span><strong id="total">0 €</strong></div>
-      <label class="campo"><span data-t="nombre"></span><input id="nombre" autocomplete="name" maxlength="60"></label>
-      <label class="campo"><span data-t="mensaje"></span><textarea id="mensaje" rows="2" maxlength="400"></textarea></label>
-      <button type="button" class="boton whatsapp" id="enviar" disabled>
-        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
-        <span class="multi">Enviar por WhatsApp<small>Envoyer · Bidali</small></span>
-      </button>
-      <div class="nota-saco" data-t="notaSaco"></div>
-    </div>
+    <h2 id="t-saco">Tu saco</h2>
+    <p class="trad">Ta hotte · Zure zakua</p>
+    <p class="vacio" id="vacio">Vacío · Vide · Hutsik</p>
+    <ul class="lineas" id="lineas"></ul>
+    <div class="total"><span>Total · Guztira</span><strong id="total">0 €</strong></div>
+    <label class="campo">Nombre · Prénom · Izena<input id="nombre" autocomplete="name" maxlength="60"></label>
+    <label class="campo">Mensaje · Message · Mezua<textarea id="mensaje" rows="2" maxlength="400"></textarea></label>
+    <button type="button" class="enviar" id="enviar" disabled>
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+      WhatsApp
+    </button>
+    <p class="pie-saco">Os contestamos con cómo hacerlo · On vous répond pour vous dire comment faire · Nola egin erantzungo dizuegu</p>
   </aside>
 </main>
 
 <button type="button" class="flotante" id="flotante"><span id="flotante-txt"></span><span id="flotante-total"></span></button>
 
 <footer>
-  <span class="mano">Eskerrik asko · Merci · ¡Gracias!</span>
-  <p data-t="pie"></p>
+  <div class="wrap">
+    <p class="gracias">Gracias · Merci · Eskerrik asko</p>
+    <p class="suave">Feliz Navidad · Joyeux Noël · Eguberri on — Mathi, Iñigo & Izpi</p>
+    <p class="creditos" id="creditos"></p>
+  </div>
 </footer>
 
 <script>
 /* Número de WhatsApp al que llegan los mensajes, en formato internacional sin "+" ni espacios
    (ej. "33612345678"). Vacío = WhatsApp deja elegir el contacto. */
 const WHATSAPP = "";
-const LANGS = ["es","fr","eu"];
 
-/* Cada texto en los tres idiomas: [castellano, francés, euskera] */
-const T = {
-  titulo:["Regalos de Navidad para la mudanza de <em>Mathi e Iñigo</em>",
-          "Cadeaux de Noël pour le déménagement de <em>Mathi et Iñigo</em>",
-          "Gabonetako opariak <em>Mathi eta Iñigoren</em> etxe berrirako"],
-  lead:["Nos hemos mudado y la casa ya está llena: estanterías, nevera, horno… y ahora toca pagarlo. Si queréis regalarnos algo, elegid una de estas cosas (o un trocito).",
-        "On a déménagé et la maison est déjà pleine : étagères, frigo, four… maintenant il faut tout payer. Si vous voulez nous faire un cadeau, choisissez l'un de ces objets (ou un petit bout).",
-        "Etxez aldatu gara eta etxea bete dugu dagoeneko: apalategiak, hozkailua, labea… eta orain ordaindu egin behar. Oparirik egin nahi badiguzue, aukeratu hauetako bat (edo zati txiki bat)."],
-  paso1:["Elige un regalo","Choisis un cadeau","Aukeratu opari bat"],
-  paso2:["Pon cuánto quieres dar","Indique combien tu veux donner","Jarri zenbat eman nahi duzun"],
-  paso3:["Mándanoslo por WhatsApp","Envoie-le-nous par WhatsApp","Bidali WhatsApp bidez"],
-  equipo:["Este año Olentzero, Mari Domingi y Père Noël vienen juntos.",
-          "Cette année, Olentzero, Mari Domingi et le Père Noël font équipe.",
-          "Aurten Olentzero, Mari Domingi eta Père Noël elkarrekin datoz."],
-  listaSub:["Puedes regalar una cosa entera o solo una parte.",
-            "Tu peux offrir un objet entier ou seulement une partie.",
-            "Gauza oso bat oparitu dezakezu edo zati bat bakarrik."],
-  anadir:["Añadir al saco","Ajouter à la hotte","Zakura gehitu"],
-  anadido:["En el saco ✓","Dans la hotte","Zakuan"],
-  traeO:["Lo trae Olentzero","Apporté par Olentzero","Olentzerok dakar"],
-  traeM:["Lo trae Mari Domingi","Apporté par Mari Domingi","Mari Domingik dakar"],
-  traeP:["Lo trae Père Noël","Apporté par le Père Noël","Père Noëlek dakar"],
-  libre:["Lo que quieras","Ce que tu veux","Nahi duzuna"],
-  sacoTitulo:["Tu saco","Ta hotte","Zure zakua"],
-  vacio:["Añade algún regalo de la lista.","Ajoute un cadeau de la liste.","Gehitu zerrendako opariren bat."],
-  aportacion:["Tu aportación","Ta participation","Zure ekarpena"],
-  quitar:["quitar","retirer","kendu"],
-  nombre:["Tu nombre","Ton prénom","Zure izena"],
-  mensaje:["Un mensaje para nosotros (opcional)","Un petit mot pour nous (facultatif)","Mezu bat guretzat (aukerakoa)"],
-  notaSaco:["Te contestamos por WhatsApp con cómo hacerlo.","On te répond sur WhatsApp pour te dire comment faire.","WhatsApp bidez erantzungo dizugu nola egin azaltzeko."],
-  pie:["Feliz Navidad y feliz año nuevo","Joyeux Noël et bonne année","Eguberri on eta urte berri on"],
-  verSaco:["Mi saco","Ma hotte","Nire zakua"]
-};
-const ITEMS = {
-  madera:[["Estantería de madera","Étagère en bois","Egurrezko apalategia"],
-          ["La de los arcos blancos. Ya tiene libros, plantas y un vigilante amarillo.","Celle aux arches blanches. Elle a déjà des livres, des plantes et un gardien jaune.","Arku zuridunak. Liburuak, landareak eta zaindari hori bat ditu jada."]],
-  metal:[["Estantería de metal","Étagère en métal","Metalezko apalategia"],
-         ["Para el trastero, las herramientas y todo lo que no cabe en ningún sitio.","Pour le cellier, les outils et tout ce qui ne rentre nulle part.","Trastelekurako, tresnetarako eta inon sartzen ez den guztirako."]],
-  nevera:[["Nevera","Réfrigérateur","Hozkailua"],
-          ["Con grifo de agua fresca en la puerta. Un lujo.","Avec distributeur d'eau fraîche sur la porte. Le luxe.","Ur fresko-iturria atean du. Luxu hutsa."]],
-  lavavajillas:[["Lavavajillas","Lave-vaisselle","Ontzi-garbigailua"],
-          ["Estrecho pero valiente. Adiós a fregar.","Étroit mais courageux. Adieu la vaisselle.","Estua baina ausarta. Agur ontziak garbitzeari."]],
-  horno:[["Horno con placas","Cuisinière avec four","Labea eta plakak"],
-         ["Cuatro fuegos y un horno para los bizcochos del domingo.","Quatre feux et un four pour les gâteaux du dimanche.","Lau su eta labe bat igandeko bizkotxoetarako."]],
-  kangoo1:[["Renault Kangoo · día 1","Renault Kangoo · jour 1","Renault Kangoo · 1. eguna"],
-           ["Primer viaje de la mudanza: cajas, cajas y más cajas.","Premier voyage : des cartons, des cartons et encore des cartons.","Lehen bidaia: kutxak, kutxak eta kutxa gehiago."]],
-  kangoo2:[["Renault Kangoo · día 2","Renault Kangoo · jour 2","Renault Kangoo · 2. eguna"],
-           ["Segundo viaje: los muebles grandes (y nuestras espaldas).","Deuxième voyage : les gros meubles (et nos dos).","Bigarren bidaia: altzari handiak (eta gure bizkarrak)."]],
-  nordico:[["Nórdico","Couette","Lumazko estalkia"],
-           ["Para pasar el invierno de París bajo el edredón.","Pour passer l'hiver parisien bien au chaud.","Pariseko negua estalki azpian pasatzeko."]],
-  sabanas:[["Sábanas bonitas","Jolis draps","Maindire politak"],
-           ["Bonitas de verdad. De las que dan ganas de hacer la cama.","Vraiment jolis. Ceux qui donnent envie de faire le lit.","Benetan politak. Ohea egiteko gogoa ematen dutenetakoak."]],
-  cortinas:[["Cortinas","Rideaux","Gortinak"],
-            ["Para que los vecinos no nos vean en pijama.","Pour que les voisins ne nous voient pas en pyjama.","Auzokoek pijaman ikus ez gaitzaten."]],
-  izpi:[["Regalo para Izpi","Cadeau pour Izpi","Izpirentzako oparia"],
-        ["Lleva cono pero no pierde la ilusión. Juguetes, chuches o una cama nueva: tú decides cuánto.","Izpi porte une collerette mais garde le moral. Jouets, friandises ou un nouveau panier : c'est toi qui choisis.","Lepokoa darama baina ilusioa ez du galtzen. Jostailuak, gozokiak edo ohe berri bat: zuk erabaki zenbat."]]
-};
-/* Tres líneas, una por idioma */
-const tri = arr => arr.map((s,i)=>`<span class="l ${LANGS[i]}" lang="${LANGS[i]}">${s}</span>`).join("");
-/* Una línea: "es · fr · eu" */
-const uno = arr => arr.join(" · ");
-
-/* Dibujos inventados para lo que no tiene foto */
-const ILU = {
-  metal:`<svg class="ilu" viewBox="0 0 400 340" aria-hidden="true"><rect width="400" height="340" fill="#DCE6EE"/><rect y="290" width="400" height="50" fill="#B98B5E"/>
-    <g fill="#8C99A6"><rect x="110" y="40" width="10" height="260"/><rect x="280" y="40" width="10" height="260"/></g>
-    <g fill="#A9B5C1" stroke="#7A8794" stroke-width="2"><rect x="104" y="60" width="192" height="12"/><rect x="104" y="128" width="192" height="12"/><rect x="104" y="196" width="192" height="12"/><rect x="104" y="264" width="192" height="12"/></g>
-    <g stroke="#7A8794" stroke-width="2" fill="none"><circle cx="115" cy="90" r="2"/><circle cx="115" cy="160" r="2"/><circle cx="285" cy="90" r="2"/><circle cx="285" cy="160" r="2"/></g>
-    <rect x="124" y="28" width="62" height="32" fill="#C9A26B"/><rect x="194" y="36" width="44" height="24" fill="#E9B949"/>
-    <rect x="126" y="92" width="50" height="36" fill="#C9A26B"/><path d="M126 102h50" stroke="#A88554" stroke-width="3"/><rect x="186" y="104" width="30" height="24" fill="#C8312B"/><rect x="226" y="86" width="54" height="42" fill="#3E6FA8"/>
-    <rect x="130" y="168" width="40" height="28" rx="4" fill="#1F6B4A"/><rect x="176" y="160" width="68" height="36" fill="#C9A26B"/><path d="M176 170h68" stroke="#A88554" stroke-width="3"/>
-    <rect x="128" y="232" width="74" height="32" fill="#7A8794"/><rect x="214" y="240" width="22" height="24" fill="#E9B949"/><rect x="244" y="228" width="34" height="36" fill="#C9A26B"/></svg>`,
-  kangoo1:kangoo(1,"#FBF6EC","#E9B949"),
-  kangoo2:kangoo(2,"#16233F","#C8312B"),
-  sabanas:`<svg class="ilu" viewBox="0 0 400 340" aria-hidden="true"><defs><pattern id="flores" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#F6D9CF"/><circle cx="9" cy="9" r="5" fill="#C8312B"/><circle cx="9" cy="9" r="2" fill="#E9B949"/><circle cx="27" cy="27" r="5" fill="#1F6B4A"/><circle cx="27" cy="27" r="2" fill="#E9B949"/></pattern></defs>
-    <rect width="400" height="340" fill="#F2E9D8"/><rect y="270" width="400" height="70" fill="#B98B5E"/>
-    <rect x="40" y="90" width="20" height="200" rx="6" fill="#8A6238"/><rect x="340" y="140" width="20" height="150" rx="6" fill="#8A6238"/>
-    <rect x="40" y="180" width="320" height="70" rx="10" fill="#FBF6EC"/>
-    <rect x="70" y="150" width="90" height="44" rx="16" fill="#fff" stroke="#E5DCCB" stroke-width="3"/><rect x="170" y="150" width="90" height="44" rx="16" fill="#fff" stroke="#E5DCCB" stroke-width="3"/>
-    <path d="M150 172h204v74c0 8-6 12-12 12H150z" fill="url(#flores)"/><path d="M150 172h204" stroke="#C8312B" stroke-width="6"/>
-    <path d="M150 172c-6 30-6 60 0 86" stroke="#E2B9AC" stroke-width="3" fill="none"/></svg>`,
-  cortinas:`<svg class="ilu" viewBox="0 0 400 340" aria-hidden="true"><rect width="400" height="340" fill="#FBF6EC"/>
-    <rect x="110" y="60" width="180" height="210" fill="#16233F"/><g fill="#fff"><circle cx="150" cy="100" r="3"/><circle cx="240" cy="90" r="2"/><circle cx="200" cy="140" r="2.5"/><circle cx="260" cy="180" r="2"/></g>
-    <circle cx="245" cy="120" r="16" fill="#F6E7B0"/><circle cx="252" cy="114" r="14" fill="#16233F"/>
-    <path d="M200 60v210M110 165h180" stroke="#FBF6EC" stroke-width="8"/><rect x="104" y="266" width="192" height="12" fill="#E5DCCB"/>
-    <rect x="70" y="40" width="260" height="8" rx="4" fill="#8A6238"/>
-    <path d="M78 46h70c-8 60 4 140 10 236H78z" fill="#C8312B"/><path d="M94 46c-2 80 0 160 2 236M116 46c-2 80 2 160 6 236M136 46c0 80 6 160 12 236" stroke="#A3261F" stroke-width="3" fill="none"/>
-    <path d="M322 46h-70c8 60-4 140-10 236h80z" fill="#C8312B"/><path d="M306 46c2 80 0 160-2 236M284 46c2 80-2 160-6 236M264 46c0 80-6 160-12 236" stroke="#A3261F" stroke-width="3" fill="none"/>
-    <path d="M78 170c30 6 50 4 76-4M322 170c-30 6-50 4-76-4" stroke="#E9B949" stroke-width="6" fill="none" stroke-linecap="round"/></svg>`
-};
-function kangoo(n,cielo,caja){
-  const noche = n===2;
-  return `<svg class="ilu" viewBox="0 0 400 340" aria-hidden="true"><rect width="400" height="340" fill="${noche?'#22325A':'#CFE3EE'}"/>
-    ${noche?'<circle cx="320" cy="70" r="22" fill="#F6E7B0"/><circle cx="330" cy="62" r="20" fill="#22325A"/><g fill="#fff"><circle cx="60" cy="50" r="2"/><circle cx="140" cy="90" r="1.6"/><circle cx="230" cy="40" r="2"/></g>':'<circle cx="320" cy="70" r="28" fill="#F6D46B"/>'}
-    <rect y="250" width="400" height="90" fill="#7D8590"/><path d="M0 292h400" stroke="#E9E4DA" stroke-width="5" stroke-dasharray="30 22"/>
-    <g transform="translate(150 108)"><rect width="34" height="30" fill="${caja}" stroke="#8A6238" stroke-width="2"/><rect x="38" y="8" width="28" height="22" fill="#C9A26B" stroke="#8A6238" stroke-width="2"/><rect x="70" y="-4" width="40" height="34" fill="#C9A26B" stroke="#8A6238" stroke-width="2"/><path d="M90 -4v34" stroke="#8A6238" stroke-width="2"/></g>
-    <rect x="140" y="136" width="140" height="6" rx="3" fill="#555"/>
-    <path d="M60 252V170c0-14 8-26 24-28h176c14 0 22 8 26 18l28 44c10 2 26 8 26 26v22z" fill="#F4F1EA" stroke="#2B2B2B" stroke-width="3"/>
-    <path d="M268 150l26 44h-52v-44z" fill="#9CC3D9" stroke="#2B2B2B" stroke-width="3"/><path d="M236 150v100" stroke="#2B2B2B" stroke-width="3"/>
-    <rect x="86" y="196" width="120" height="34" rx="6" fill="${noche?'#C8312B':'#1F6B4A'}"/><text x="146" y="221" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="22" fill="#fff" text-anchor="middle">KANGOO</text>
-    <circle cx="232" cy="210" r="4" fill="#2B2B2B"/><rect x="330" y="224" width="16" height="10" rx="3" fill="#F6D46B"/>
-    <circle cx="110" cy="254" r="24" fill="#2B2B2B"/><circle cx="110" cy="254" r="10" fill="#B9B4AA"/><circle cx="290" cy="254" r="24" fill="#2B2B2B"/><circle cx="290" cy="254" r="10" fill="#B9B4AA"/>
-    <circle cx="350" cy="50" r="0"/><g transform="translate(24 30)"><circle cx="34" cy="34" r="32" fill="${noche?'#E9B949':'#C8312B'}" stroke="#fff" stroke-width="4"/><text x="34" y="47" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="38" fill="#fff" text-anchor="middle">${n}</text></g></svg>`;
-}
-
+/* nombre: [castellano, francés, euskera] */
 const REGALOS = [
-  {id:"madera",       precio:170, img:"img/estanteria-madera.webp", trae:"O"},
-  {id:"metal",        precio:40,  ilu:true,                         trae:"O"},
-  {id:"nevera",       precio:90,  img:"img/nevera.webp",            trae:"P"},
-  {id:"lavavajillas", precio:75,  img:"img/lavavajillas.webp",      trae:"P"},
-  {id:"horno",        precio:75,  img:"img/horno.webp",             trae:"O"},
-  {id:"kangoo1",      precio:35,  ilu:true,                         trae:"O"},
-  {id:"kangoo2",      precio:40,  ilu:true,                         trae:"P"},
-  {id:"nordico",      precio:84,  img:"img/nordico.webp",           trae:"M"},
-  {id:"sabanas",      precio:120, ilu:true,                         trae:"M"},
-  {id:"cortinas",     precio:120, ilu:true,                         trae:"M"},
-  {id:"izpi",         precio:null, img:"img/izpi.webp",             trae:"M", sugerido:20}
+  {id:"madera",       precio:170, img:"img/estanteria-madera.webp", nombre:["Estantería de madera","Étagère en bois","Egurrezko apalategia"]},
+  {id:"metal",        precio:40,  img:"img/estanteria-metal.jpg",   nombre:["Estantería de metal","Étagère en métal","Metalezko apalategia"]},
+  {id:"nevera",       precio:90,  img:"img/nevera.webp",            nombre:["Nevera","Réfrigérateur","Hozkailua"]},
+  {id:"lavavajillas", precio:75,  img:"img/lavavajillas.webp",      nombre:["Lavavajillas","Lave-vaisselle","Ontzi-garbigailua"]},
+  {id:"horno",        precio:75,  img:"img/horno.webp",             nombre:["Horno con placas","Cuisinière avec four","Labea eta plakak"]},
+  {id:"nordico",      precio:63,  img:"img/nordico.webp",           nombre:["Nórdico","Couette","Lumazko estalkia"]},
+  {id:"cortinas",     precio:120, img:"img/cortinas.jpg",           nombre:["Cortinas","Rideaux","Gortinak"]},
+  {id:"izpi",         precio:null, sugerido:20, img:"img/izpi.webp", nombre:["Regalo para Izpi","Cadeau pour Izpi","Izpirentzako oparia"]}
 ];
-const SIMBOLO = {O:"olentzero",M:"maridomingi",P:"perenoel"};
+const LIBRE = "Lo que quieras · Ce que tu veux · Nahi duzuna";
 const MAX_LIBRE = 500;
+
+/* Fotos de Wikimedia Commons: [texto, autor, licencia, enlace] */
+const CREDITOS = [
+  ["Olentzero & Mari Domingi","Ordiziako Jakintza Ikastola","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Olentzero_mari_domingi_0002.jpg"],
+  ["Père Noël","Ninaceline63","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:P%C3%A8re_No%C3%ABl_%C3%A0_Notre_Dame.jpg"],
+  ["Estantería de metal","Shixart1985","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Assemble_metal_components_for_shelving_unit_in_home_workshop.jpg"],
+  ["Cortinas","Downtowngal","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Dip_dyed_linen_curtains.jpg"]
+];
 
 let saco = {};
 try { saco = JSON.parse(localStorage.getItem("regalos-saco")) || {}; } catch(e) { saco = {}; }
@@ -477,52 +201,37 @@ for (const k of Object.keys(saco)) if (!REGALOS.find(r=>r.id===k)) delete saco[k
 const $ = s => document.querySelector(s);
 const eur = n => (Math.round(n*100)/100).toLocaleString("es-ES",{maximumFractionDigits:2}) + " €";
 const guardar = () => localStorage.setItem("regalos-saco", JSON.stringify(saco));
-
-function textos(){
-  document.querySelectorAll("[data-t]").forEach(el=>{ el.innerHTML = tri(T[el.dataset.t]); });
-}
+const total = () => Object.values(saco).reduce((a,b)=>a+(+b||0),0);
 
 function pintarLista(){
   $("#lista").innerHTML = REGALOS.map(r=>{
-    const [nom, desc] = ITEMS[r.id];
-    const visual = r.img ? `<img src="${r.img}" alt="${uno(nom)}" loading="lazy">` : ILU[r.id];
-    const precio = r.precio ? `<span class="precio">${eur(r.precio)}</span>` : `<span class="precio libre">${uno(T.libre)}</span>`;
     const dentro = r.id in saco;
-    const txt = dentro ? T.anadido : T.anadir;
-    return `<article class="regalo${dentro?" en-saco":""}" data-id="${r.id}">
-      <div class="marco">${visual}${precio}<span class="lazo">✓</span></div>
-      <div class="cuerpo">
-        <h3>${tri(nom)}</h3>
-        <p class="desc">${tri(desc)}</p>
-        <div class="portador"><svg viewBox="0 0 120 160" aria-hidden="true"><use href="#${SIMBOLO[r.trae]}"/></svg><span class="quien">${tri(T["trae"+r.trae])}</span></div>
-        <button type="button" class="boton" aria-pressed="${dentro}"><span class="multi">${txt[0]}<small>${txt[1]} · ${txt[2]}</small></span></button>
-      </div></article>`;
+    return `<article class="regalo${dentro?" dentro":""}" data-id="${r.id}">
+      <img src="${r.img}" alt="${r.nombre[0]}" loading="lazy">
+      <div class="fila"><h3>${r.nombre[0]}</h3><span class="precio">${r.precio?eur(r.precio):""}</span></div>
+      <p class="trad">${r.nombre[1]} · ${r.nombre[2]}${r.precio?"":`<br>${LIBRE}`}</p>
+      <button type="button" class="boton" aria-pressed="${dentro}">${dentro?"✓ Añadido · Ajouté · Gehituta":"Añadir · Ajouter · Gehitu"}</button>
+    </article>`;
   }).join("");
 }
 
 function pintarSaco(){
   const ids = REGALOS.filter(r=>r.id in saco);
   $("#vacio").hidden = ids.length>0;
-  $("#lineas").innerHTML = ids.map(r=>{
-    const max = r.precio || MAX_LIBRE;
-    return `<li class="linea" data-id="${r.id}">
-      <span class="nom">${tri(ITEMS[r.id][0])}</span>
-      <button type="button" class="quitar">${uno(T.quitar)}</button>
-      <label><span>${tri(T.aportacion)}${r.precio?`<span class="l">/ ${eur(r.precio)}</span>`:""}</span>
-        <span class="cifra"><input type="number" inputmode="decimal" min="1" max="${max}" step="1" value="${saco[r.id]}"><span>€</span></span>
-      </label></li>`;
-  }).join("");
+  $("#lineas").innerHTML = ids.map(r=>`<li class="linea" data-id="${r.id}">
+      <div class="arriba"><span class="nom">${r.nombre[0]}</span><button type="button" class="quitar">Quitar · Retirer · Kendu</button></div>
+      <label>${r.precio?`De ${eur(r.precio)}`:"Aportación · Participation · Ekarpena"}
+        <span class="cifra"><input type="number" inputmode="decimal" min="1" max="${r.precio||MAX_LIBRE}" step="1" value="${saco[r.id]}"><span>€</span></span>
+      </label></li>`).join("");
   actualizarTotal();
 }
-
-function total(){ return Object.values(saco).reduce((a,b)=>a+(+b||0),0); }
 
 function actualizarTotal(){
   const n = Object.keys(saco).length, tot = total();
   $("#total").textContent = eur(tot);
   $("#enviar").disabled = n===0 || tot<=0;
   $("#flotante").classList.toggle("visible", n>0);
-  $("#flotante-txt").textContent = `${uno(T.verSaco)} (${n})`;
+  $("#flotante-txt").textContent = `Saco · Hotte · Zakua (${n})`;
   $("#flotante-total").textContent = eur(tot);
 }
 
@@ -533,25 +242,21 @@ function alternar(id){
 }
 
 $("#lista").addEventListener("click", e=>{
-  const b = e.target.closest(".boton"); if (!b) return;
-  alternar(b.closest(".regalo").dataset.id);
+  const b = e.target.closest(".boton"); if (b) alternar(b.closest(".regalo").dataset.id);
 });
 $("#lineas").addEventListener("click", e=>{
-  if (!e.target.closest(".quitar")) return;
-  alternar(e.target.closest(".linea").dataset.id);
+  if (e.target.closest(".quitar")) alternar(e.target.closest(".linea").dataset.id);
 });
 $("#lineas").addEventListener("input", e=>{
   if (e.target.tagName!=="INPUT") return;
-  const id = e.target.closest(".linea").dataset.id;
-  saco[id] = Math.max(0, +e.target.value || 0);
+  saco[e.target.closest(".linea").dataset.id] = Math.max(0, +e.target.value || 0);
   guardar(); actualizarTotal();
 });
 $("#lineas").addEventListener("change", e=>{
   if (e.target.tagName!=="INPUT") return;
   const id = e.target.closest(".linea").dataset.id, r = REGALOS.find(x=>x.id===id);
-  const max = r.precio || MAX_LIBRE;
   let v = Math.round((+e.target.value||0)*100)/100;
-  v = Math.min(max, Math.max(1, v || 1));
+  v = Math.min(r.precio || MAX_LIBRE, Math.max(1, v || 1));
   saco[id] = v; e.target.value = v;
   guardar(); actualizarTotal();
 });
@@ -561,20 +266,23 @@ $("#enviar").addEventListener("click", ()=>{
   const nombre = $("#nombre").value.trim(), msg = $("#mensaje").value.trim();
   const lineas = REGALOS.filter(r=>r.id in saco).map(r=>{
     const v = saco[r.id];
-    const parte = r.precio && v < r.precio ? ` (/ ${eur(r.precio)})` : "";
-    return `• ${uno(ITEMS[r.id][0])}: ${eur(v)}${parte}`;
+    return `• ${r.nombre[0]}: ${eur(v)}${r.precio && v < r.precio ? ` (de ${eur(r.precio)})` : ""}`;
   });
   const texto = [
-    "¡Hola! · Coucou ! · Kaixo! Mathi & Iñigo 🎄",
-    ...(nombre ? ["", `— ${nombre}`] : []), "",
+    `Kaixo Mathi & Iñigo! 🎄${nombre ? ` — ${nombre}` : ""}`, "",
     ...lineas, "",
-    `*Total · Guztira: ${eur(total())}*`,
+    `*Total: ${eur(total())}*`,
     ...(msg ? ["", msg] : [])
   ].join("\n");
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
 });
 
-textos(); pintarLista(); pintarSaco();
+if (CREDITOS.length) {
+  $("#creditos").innerHTML = "Fotos (Wikimedia Commons): " + CREDITOS.map(([que,autor,lic,url])=>
+    `${que}: <a href="${url}" rel="noopener">${autor}</a>, ${lic}`).join(" · ");
+}
+
+pintarLista(); pintarSaco();
 </script>
 </body>
 </html>
