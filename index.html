@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Regalos de Navidad · Mathi & Iñigo</title>
-<meta name="description" content="Olentzero, Mari Domingi y Père Noël traen regalos para la mudanza de Mathi e Iñigo.">
-<meta property="og:title" content="Regalos de Navidad · Mathi & Iñigo">
-<meta property="og:description" content="Olentzero, Mari Domingi y Père Noël traen regalos para la mudanza de Mathi e Iñigo.">
+<title>Regalos · Cadeaux · Opariak — Mathi & Iñigo</title>
+<meta name="description" content="Olentzero, Mari Domingi eta Père Noël · Mathi & Iñigo">
+<meta property="og:title" content="Regalos · Cadeaux · Opariak — Mathi & Iñigo">
+<meta property="og:description" content="Olentzero, Mari Domingi eta Père Noël · Mathi & Iñigo">
 <meta property="og:image" content="img/estanteria-madera.webp">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,11 +42,7 @@ p{margin:0}
 @media (prefers-reduced-motion:reduce){.nieve{animation:none}}
 .barra{position:relative;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 .firma{font-family:var(--mano);font-size:1.6rem;color:var(--oro)}
-.idiomas{display:flex;gap:.25rem;background:#ffffff14;border:1px solid #ffffff2a;border-radius:99px;padding:.25rem}
-.idiomas button{background:none;border:0;border-radius:99px;padding:.35rem .8rem;font-weight:800;font-size:.85rem;letter-spacing:.04em;cursor:pointer;color:#fff;opacity:.75}
-.idiomas button[aria-pressed="true"]{background:var(--papel);color:var(--noche);opacity:1}
-.idiomas button:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
-.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:end;padding-top:clamp(1.5rem,4vw,3rem)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;padding-top:clamp(1.5rem,4vw,3rem)}
 .saludo{font-family:var(--mano);font-size:clamp(1.6rem,3vw,2.2rem);color:var(--oro);transform:rotate(-2deg);transform-origin:left;display:inline-block}
 .hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);margin:.4rem 0 1rem;letter-spacing:-.01em}
 .hero h1 em{font-style:normal;color:var(--rojo2)}
@@ -134,6 +130,44 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
   .flotante.visible{transform:none}
   body{padding-bottom:5rem}
 }
+/* ---------- Trilingüe ---------- */
+.l{display:block}
+.l.fr{font-style:italic}
+.tri-tag{display:inline-block;font-family:var(--texto);font-style:normal;font-weight:800;font-size:.62em;letter-spacing:.08em;vertical-align:.18em;margin-right:.45em;padding:.05em .4em;border-radius:5px;border:1.5px solid currentColor;opacity:.7}
+.hero .l.fr{color:#BFD0F5}.hero .l.eu{color:var(--oro)}
+main .l.fr,footer .l.fr{color:#35589A}main .l.eu{color:var(--verde)}
+footer .l.fr{color:#BFD0F5}footer .l.eu{color:var(--oro)}
+.hero h1 .l.es{font-size:1em}
+.hero h1 .l.fr,.hero h1 .l.eu{font-size:.46em;line-height:1.1;margin-top:.35em;font-weight:600}
+.hero h1 .l.fr em,.hero h1 .l.eu em{color:inherit;text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.12em}
+.hero .lead .l+.l{margin-top:.6rem}
+.hero .lead .l.fr,.hero .lead .l.eu{font-size:.93em}
+.pasos li{flex-direction:row;align-items:flex-start;border-radius:16px;padding:.5rem .9rem .5rem .5rem}
+.pasos li .l{font-size:.9rem;line-height:1.3}
+.pasos li .l.fr,.pasos li .l.eu{font-size:.8rem;font-weight:600}
+.equipo .l{line-height:1.35}
+.equipo .l.fr,.equipo .l.eu{font-size:.88rem}
+.titulo-sec h2 .sep{color:var(--rojo);margin:0 .15em}
+.titulo-sec p .l{font-size:.92rem}
+.cuerpo h3 .l.fr,.cuerpo h3 .l.eu{font-size:.72em;font-weight:600;line-height:1.15;margin-top:.15em}
+.cuerpo p.desc .l{font-size:.9rem;line-height:1.38}
+.cuerpo p.desc .l+.l{margin-top:.3rem}
+.portador .quien{display:flex;flex-direction:column;line-height:1.2}
+.portador .quien .l{font-size:.75rem}
+.boton .multi{display:flex;flex-direction:column;line-height:1.15;text-align:center}
+.boton .multi small{font-weight:600;font-size:.78em;opacity:.88}
+.saco-cab .l{line-height:1.15}
+.saco-cab h2 .l.fr,.saco-cab h2 .l.eu{font-size:.62em;font-weight:600}
+.saco-cab h2 .l.fr,.saco-cab h2 .l.eu,.saco-cab p .l{color:#fff!important;opacity:.85}
+.vacio .l{font-size:.9rem}
+.linea .nom .l.fr,.linea .nom .l.eu{font-size:.78rem;font-weight:600}
+.linea label .l{font-size:.75rem;line-height:1.2}
+.total span .l{line-height:1.25}
+.campo .l{line-height:1.25}
+.campo .l.fr,.campo .l.eu{font-size:.78rem;font-weight:600}
+.nota-saco .l+.l{margin-top:.2rem}
+.firma{font-size:1.8rem}
+footer p .l{line-height:1.5}
 </style>
 </head>
 <body>
@@ -248,19 +282,12 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
 <header class="hero">
   <div class="nieve" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="barra">
-      <span class="firma">Mathi & Iñigo</span>
-      <div class="idiomas" role="group" aria-label="Idioma / Langue / Hizkuntza">
-        <button type="button" data-lang="es" aria-pressed="true">ES</button>
-        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
-        <button type="button" data-lang="eu" aria-pressed="false">EU</button>
-      </div>
-    </div>
+    <div class="barra"><span class="firma">Mathi & Iñigo</span></div>
     <div class="hero-grid">
       <div>
-        <span class="saludo" data-t="saludo"></span>
-        <h1 data-t="titulo" data-html></h1>
-        <p class="lead" data-t="lead"></p>
+        <span class="saludo">¡Feliz Navidad! · Joyeux Noël ! · Eguberri on!</span>
+        <h1 data-t="titulo"></h1>
+        <div class="lead" data-t="lead"></div>
         <ol class="pasos">
           <li><b>1</b><span data-t="paso1"></span></li>
           <li><b>2</b><span data-t="paso2"></span></li>
@@ -273,7 +300,7 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
           <figure><svg viewBox="0 0 120 160" role="img" aria-label="Père Noël"><use href="#perenoel"/></svg><figcaption>Père Noël</figcaption></figure>
           <figure><svg viewBox="0 0 120 160" role="img" aria-label="Mari Domingi"><use href="#maridomingi"/></svg><figcaption>Mari Domingi</figcaption></figure>
         </div>
-        <p class="equipo" data-t="equipo"></p>
+        <div class="equipo" data-t="equipo"></div>
       </div>
     </div>
   </div>
@@ -283,7 +310,7 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
 <main class="wrap principal">
   <section aria-labelledby="t-lista">
     <div class="titulo-sec">
-      <h2 id="t-lista" data-t="listaTitulo"></h2>
+      <h2 id="t-lista">La lista<span class="sep">·</span>La liste<span class="sep">·</span>Zerrenda</h2>
       <p data-t="listaSub"></p>
     </div>
     <div class="lista" id="lista"></div>
@@ -292,19 +319,19 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
   <aside class="saco" id="saco" aria-labelledby="t-saco">
     <div class="saco-cab">
       <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#saco"/></svg>
-      <div><h2 id="t-saco" data-t="sacoTitulo"></h2><p data-t="sacoSub"></p></div>
+      <div><h2 id="t-saco" data-t="sacoTitulo"></h2></div>
     </div>
     <div class="saco-cuerpo">
-      <div class="vacio" id="vacio"><span class="mano" data-t="vacioMano"></span><span data-t="vacio"></span></div>
+      <div class="vacio" id="vacio"><span class="mano">¡Vacío! · Vide ! · Hutsik!</span><span data-t="vacio"></span></div>
       <ul class="lineas" id="lineas"></ul>
-      <div class="total"><span data-t="total"></span><strong id="total">0 €</strong></div>
+      <div class="total"><span>Total · Guztira</span><strong id="total">0 €</strong></div>
       <label class="campo"><span data-t="nombre"></span><input id="nombre" autocomplete="name" maxlength="60"></label>
       <label class="campo"><span data-t="mensaje"></span><textarea id="mensaje" rows="2" maxlength="400"></textarea></label>
       <button type="button" class="boton whatsapp" id="enviar" disabled>
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
-        <span data-t="enviar"></span>
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+        <span class="multi">Enviar por WhatsApp<small>Envoyer · Bidali</small></span>
       </button>
-      <p class="nota-saco" data-t="notaSaco"></p>
+      <div class="nota-saco" data-t="notaSaco"></div>
     </div>
   </aside>
 </main>
@@ -312,7 +339,7 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
 <button type="button" class="flotante" id="flotante"><span id="flotante-txt"></span><span id="flotante-total"></span></button>
 
 <footer>
-  <span class="mano" data-t="gracias"></span>
+  <span class="mano">Eskerrik asko · Merci · ¡Gracias!</span>
   <p data-t="pie"></p>
 </footer>
 
@@ -320,105 +347,69 @@ footer p{opacity:.8;font-size:.95rem;margin-top:.3rem}
 /* Número de WhatsApp al que llegan los mensajes, en formato internacional sin "+" ni espacios
    (ej. "33612345678"). Vacío = WhatsApp deja elegir el contacto. */
 const WHATSAPP = "";
+const LANGS = ["es","fr","eu"];
 
+/* Cada texto en los tres idiomas: [castellano, francés, euskera] */
 const T = {
-  es:{
-    saludo:"¡Zorionak! ¡Joyeux Noël! ¡Feliz Navidad!",
-    titulo:"Regalos de Navidad para la mudanza de <em>Mathi e Iñigo</em>",
-    lead:"Nos hemos mudado y la casa ya está llena: estanterías, nevera, horno… y ahora toca pagarlo. Si este año queréis regalarnos algo, elegid una de estas cosas (o un trocito) y nos ayudáis con la mudanza.",
-    paso1:"Elige un regalo", paso2:"Pon cuánto quieres poner", paso3:"Mándanoslo por WhatsApp",
-    equipo:"Este año Olentzero, Mari Domingi y Père Noël vienen juntos.",
-    listaTitulo:"La lista", listaSub:"Puedes regalar una cosa entera o solo una parte.",
-    anadir:"Añadir al saco", anadido:"En el saco ✓", enSaco:"En el saco",
-    traeO:"Lo trae Olentzero", traeM:"Lo trae Mari Domingi", traeP:"Lo trae Père Noël",
-    libre:"Lo que quieras",
-    sacoTitulo:"Tu saco", sacoSub:"Lo que vas a regalar",
-    vacioMano:"¡Saco vacío!", vacio:"Añade algún regalo de la lista.",
-    aportacion:"Tu aportación", quitar:"quitar",
-    total:"Total", nombre:"Tu nombre", mensaje:"Un mensaje para nosotros (opcional)",
-    enviar:"Enviar por WhatsApp", notaSaco:"Te contestamos por WhatsApp con cómo hacerlo. ¡Eskerrik asko!",
-    verSaco:"Ver mi saco",
-    gracias:"¡Eskerrik asko · Merci · Gracias!", pie:"Zorionak eta urte berri on · Mathi, Iñigo e Izpi",
-    wHola:"¡Hola Mathi e Iñigo! 🎄", wSoy:"Soy {n} y os quiero regalar:", wSinNombre:"Os quiero regalar:", wTotal:"Total", wDe:"de",
-    items:{
-      madera:["Estantería de madera","La de los arcos blancos. Ya tiene libros, plantas y un vigilante amarillo."],
-      metal:["Estantería de metal","Para el trastero, las herramientas y todo lo que no cabe en ningún sitio."],
-      nevera:["Nevera","Con grifo de agua fresca en la puerta. Un lujo."],
-      lavavajillas:["Lavavajillas","Estrecho pero valiente. Adiós a fregar."],
-      horno:["Horno con placas","Cuatro fuegos y un horno para los bizcochos del domingo."],
-      kangoo1:["Renault Kangoo · día 1","Primer viaje de la mudanza: cajas, cajas y más cajas."],
-      kangoo2:["Renault Kangoo · día 2","Segundo viaje: los muebles grandes (y nuestras espaldas)."],
-      nordico:["Nórdico","Para pasar el invierno de París bajo el edredón."],
-      sabanas:["Sábanas bonitas","Bonitas de verdad. De las que dan ganas de hacer la cama."],
-      cortinas:["Cortinas","Para que los vecinos no nos vean en pijama."],
-      izpi:["Regalo para Izpi","Lleva cono pero no pierde la ilusión. Juguetes, chuches o una cama nueva: tú decides cuánto."]
-    }
-  },
-  fr:{
-    saludo:"Zorionak ! Joyeux Noël ! ¡Feliz Navidad!",
-    titulo:"Cadeaux de Noël pour le déménagement de <em>Mathi et Iñigo</em>",
-    lead:"On a déménagé et la maison est déjà pleine : étagères, frigo, four… maintenant il faut tout payer. Si vous voulez nous faire un cadeau cette année, choisissez l'un de ces objets (ou un petit bout) et vous nous aidez pour le déménagement.",
-    paso1:"Choisis un cadeau", paso2:"Indique combien tu veux mettre", paso3:"Envoie-le-nous par WhatsApp",
-    equipo:"Cette année, Olentzero, Mari Domingi et le Père Noël font équipe.",
-    listaTitulo:"La liste", listaSub:"Tu peux offrir un objet entier ou seulement une partie.",
-    anadir:"Ajouter à la hotte", anadido:"Dans la hotte ✓", enSaco:"Dans la hotte",
-    traeO:"Apporté par Olentzero", traeM:"Apporté par Mari Domingi", traeP:"Apporté par le Père Noël",
-    libre:"Ce que tu veux",
-    sacoTitulo:"Ta hotte", sacoSub:"Ce que tu vas offrir",
-    vacioMano:"Hotte vide !", vacio:"Ajoute un cadeau de la liste.",
-    aportacion:"Ta participation", quitar:"retirer",
-    total:"Total", nombre:"Ton prénom", mensaje:"Un petit mot pour nous (facultatif)",
-    enviar:"Envoyer par WhatsApp", notaSaco:"On te répond sur WhatsApp pour te dire comment faire. Merci !",
-    verSaco:"Voir ma hotte",
-    gracias:"Eskerrik asko · Merci · ¡Gracias!", pie:"Joyeux Noël et bonne année · Mathi, Iñigo et Izpi",
-    wHola:"Coucou Mathi et Iñigo ! 🎄", wSoy:"C'est {n}, je veux vous offrir :", wSinNombre:"Je veux vous offrir :", wTotal:"Total", wDe:"sur",
-    items:{
-      madera:["Étagère en bois","Celle aux arches blanches. Elle a déjà des livres, des plantes et un gardien jaune."],
-      metal:["Étagère en métal","Pour le cellier, les outils et tout ce qui ne rentre nulle part."],
-      nevera:["Réfrigérateur","Avec distributeur d'eau fraîche sur la porte. Le luxe."],
-      lavavajillas:["Lave-vaisselle","Étroit mais courageux. Adieu la vaisselle."],
-      horno:["Cuisinière avec four","Quatre feux et un four pour les gâteaux du dimanche."],
-      kangoo1:["Renault Kangoo · jour 1","Premier voyage du déménagement : des cartons, des cartons et encore des cartons."],
-      kangoo2:["Renault Kangoo · jour 2","Deuxième voyage : les gros meubles (et nos dos)."],
-      nordico:["Couette","Pour passer l'hiver parisien bien au chaud."],
-      sabanas:["Jolis draps","Vraiment jolis. Ceux qui donnent envie de faire le lit."],
-      cortinas:["Rideaux","Pour que les voisins ne nous voient pas en pyjama."],
-      izpi:["Cadeau pour Izpi","Izpi porte une collerette mais garde le moral. Jouets, friandises ou un nouveau panier : c'est toi qui choisis le montant."]
-    }
-  },
-  eu:{
-    saludo:"Zorionak! Joyeux Noël! ¡Feliz Navidad!",
-    titulo:"Gabonetako opariak <em>Mathi eta Iñigoren</em> etxe berrirako",
-    lead:"Etxez aldatu gara eta etxea bete dugu dagoeneko: apalategiak, hozkailua, labea… eta orain ordaindu egin behar. Aurten oparirik egin nahi badiguzue, aukeratu hauetako bat (edo zati txiki bat) eta etxe-aldaketan lagunduko diguzue.",
-    paso1:"Aukeratu opari bat", paso2:"Jarri zenbat eman nahi duzun", paso3:"Bidali WhatsApp bidez",
-    equipo:"Aurten Olentzero, Mari Domingi eta Père Noël elkarrekin datoz.",
-    listaTitulo:"Zerrenda", listaSub:"Gauza oso bat oparitu dezakezu edo zati bat bakarrik.",
-    anadir:"Zakura gehitu", anadido:"Zakuan ✓", enSaco:"Zakuan",
-    traeO:"Olentzerok dakar", traeM:"Mari Domingik dakar", traeP:"Père Noëlek dakar",
-    libre:"Nahi duzuna",
-    sacoTitulo:"Zure zakua", sacoSub:"Oparituko duzuna",
-    vacioMano:"Zakua hutsik!", vacio:"Gehitu zerrendako opariren bat.",
-    aportacion:"Zure ekarpena", quitar:"kendu",
-    total:"Guztira", nombre:"Zure izena", mensaje:"Mezu bat guretzat (aukerakoa)",
-    enviar:"WhatsApp bidez bidali", notaSaco:"WhatsApp bidez erantzungo dizugu nola egin azaltzeko. Eskerrik asko!",
-    verSaco:"Nire zakua ikusi",
-    gracias:"Eskerrik asko · Merci · ¡Gracias!", pie:"Eguberri on eta urte berri on · Mathi, Iñigo eta Izpi",
-    wHola:"Kaixo Mathi eta Iñigo! 🎄", wSoy:"{n} naiz eta hau oparitu nahi dizuet:", wSinNombre:"Hau oparitu nahi dizuet:", wTotal:"Guztira", wDe:"/",
-    items:{
-      madera:["Egurrezko apalategia","Arku zuridunak. Liburuak, landareak eta zaindari hori bat ditu jada."],
-      metal:["Metalezko apalategia","Trastelekurako, tresnetarako eta inon sartzen ez den guztirako."],
-      nevera:["Hozkailua","Ur fresko-iturria atean du. Luxu hutsa."],
-      lavavajillas:["Ontzi-garbigailua","Estua baina ausarta. Agur ontziak garbitzeari."],
-      horno:["Labea eta plakak","Lau su eta labe bat igandeko bizkotxoetarako."],
-      kangoo1:["Renault Kangoo · 1. eguna","Etxe-aldaketaren lehen bidaia: kutxak, kutxak eta kutxa gehiago."],
-      kangoo2:["Renault Kangoo · 2. eguna","Bigarren bidaia: altzari handiak (eta gure bizkarrak)."],
-      nordico:["Lumazko estalkia","Pariseko negua estalki azpian pasatzeko."],
-      sabanas:["Maindire politak","Benetan politak. Ohea egiteko gogoa ematen dutenetakoak."],
-      cortinas:["Gortinak","Auzokoek pijaman ikus ez gaitzaten."],
-      izpi:["Izpirentzako oparia","Lepokoa darama baina ilusioa ez du galtzen. Jostailuak, gozokiak edo ohe berri bat: zuk erabaki zenbat."]
-    }
-  }
+  titulo:["Regalos de Navidad para la mudanza de <em>Mathi e Iñigo</em>",
+          "Cadeaux de Noël pour le déménagement de <em>Mathi et Iñigo</em>",
+          "Gabonetako opariak <em>Mathi eta Iñigoren</em> etxe berrirako"],
+  lead:["Nos hemos mudado y la casa ya está llena: estanterías, nevera, horno… y ahora toca pagarlo. Si queréis regalarnos algo, elegid una de estas cosas (o un trocito).",
+        "On a déménagé et la maison est déjà pleine : étagères, frigo, four… maintenant il faut tout payer. Si vous voulez nous faire un cadeau, choisissez l'un de ces objets (ou un petit bout).",
+        "Etxez aldatu gara eta etxea bete dugu dagoeneko: apalategiak, hozkailua, labea… eta orain ordaindu egin behar. Oparirik egin nahi badiguzue, aukeratu hauetako bat (edo zati txiki bat)."],
+  paso1:["Elige un regalo","Choisis un cadeau","Aukeratu opari bat"],
+  paso2:["Pon cuánto quieres dar","Indique combien tu veux donner","Jarri zenbat eman nahi duzun"],
+  paso3:["Mándanoslo por WhatsApp","Envoie-le-nous par WhatsApp","Bidali WhatsApp bidez"],
+  equipo:["Este año Olentzero, Mari Domingi y Père Noël vienen juntos.",
+          "Cette année, Olentzero, Mari Domingi et le Père Noël font équipe.",
+          "Aurten Olentzero, Mari Domingi eta Père Noël elkarrekin datoz."],
+  listaSub:["Puedes regalar una cosa entera o solo una parte.",
+            "Tu peux offrir un objet entier ou seulement une partie.",
+            "Gauza oso bat oparitu dezakezu edo zati bat bakarrik."],
+  anadir:["Añadir al saco","Ajouter à la hotte","Zakura gehitu"],
+  anadido:["En el saco ✓","Dans la hotte","Zakuan"],
+  traeO:["Lo trae Olentzero","Apporté par Olentzero","Olentzerok dakar"],
+  traeM:["Lo trae Mari Domingi","Apporté par Mari Domingi","Mari Domingik dakar"],
+  traeP:["Lo trae Père Noël","Apporté par le Père Noël","Père Noëlek dakar"],
+  libre:["Lo que quieras","Ce que tu veux","Nahi duzuna"],
+  sacoTitulo:["Tu saco","Ta hotte","Zure zakua"],
+  vacio:["Añade algún regalo de la lista.","Ajoute un cadeau de la liste.","Gehitu zerrendako opariren bat."],
+  aportacion:["Tu aportación","Ta participation","Zure ekarpena"],
+  quitar:["quitar","retirer","kendu"],
+  nombre:["Tu nombre","Ton prénom","Zure izena"],
+  mensaje:["Un mensaje para nosotros (opcional)","Un petit mot pour nous (facultatif)","Mezu bat guretzat (aukerakoa)"],
+  notaSaco:["Te contestamos por WhatsApp con cómo hacerlo.","On te répond sur WhatsApp pour te dire comment faire.","WhatsApp bidez erantzungo dizugu nola egin azaltzeko."],
+  pie:["Feliz Navidad y feliz año nuevo","Joyeux Noël et bonne année","Eguberri on eta urte berri on"],
+  verSaco:["Mi saco","Ma hotte","Nire zakua"]
 };
+const ITEMS = {
+  madera:[["Estantería de madera","Étagère en bois","Egurrezko apalategia"],
+          ["La de los arcos blancos. Ya tiene libros, plantas y un vigilante amarillo.","Celle aux arches blanches. Elle a déjà des livres, des plantes et un gardien jaune.","Arku zuridunak. Liburuak, landareak eta zaindari hori bat ditu jada."]],
+  metal:[["Estantería de metal","Étagère en métal","Metalezko apalategia"],
+         ["Para el trastero, las herramientas y todo lo que no cabe en ningún sitio.","Pour le cellier, les outils et tout ce qui ne rentre nulle part.","Trastelekurako, tresnetarako eta inon sartzen ez den guztirako."]],
+  nevera:[["Nevera","Réfrigérateur","Hozkailua"],
+          ["Con grifo de agua fresca en la puerta. Un lujo.","Avec distributeur d'eau fraîche sur la porte. Le luxe.","Ur fresko-iturria atean du. Luxu hutsa."]],
+  lavavajillas:[["Lavavajillas","Lave-vaisselle","Ontzi-garbigailua"],
+          ["Estrecho pero valiente. Adiós a fregar.","Étroit mais courageux. Adieu la vaisselle.","Estua baina ausarta. Agur ontziak garbitzeari."]],
+  horno:[["Horno con placas","Cuisinière avec four","Labea eta plakak"],
+         ["Cuatro fuegos y un horno para los bizcochos del domingo.","Quatre feux et un four pour les gâteaux du dimanche.","Lau su eta labe bat igandeko bizkotxoetarako."]],
+  kangoo1:[["Renault Kangoo · día 1","Renault Kangoo · jour 1","Renault Kangoo · 1. eguna"],
+           ["Primer viaje de la mudanza: cajas, cajas y más cajas.","Premier voyage : des cartons, des cartons et encore des cartons.","Lehen bidaia: kutxak, kutxak eta kutxa gehiago."]],
+  kangoo2:[["Renault Kangoo · día 2","Renault Kangoo · jour 2","Renault Kangoo · 2. eguna"],
+           ["Segundo viaje: los muebles grandes (y nuestras espaldas).","Deuxième voyage : les gros meubles (et nos dos).","Bigarren bidaia: altzari handiak (eta gure bizkarrak)."]],
+  nordico:[["Nórdico","Couette","Lumazko estalkia"],
+           ["Para pasar el invierno de París bajo el edredón.","Pour passer l'hiver parisien bien au chaud.","Pariseko negua estalki azpian pasatzeko."]],
+  sabanas:[["Sábanas bonitas","Jolis draps","Maindire politak"],
+           ["Bonitas de verdad. De las que dan ganas de hacer la cama.","Vraiment jolis. Ceux qui donnent envie de faire le lit.","Benetan politak. Ohea egiteko gogoa ematen dutenetakoak."]],
+  cortinas:[["Cortinas","Rideaux","Gortinak"],
+            ["Para que los vecinos no nos vean en pijama.","Pour que les voisins ne nous voient pas en pyjama.","Auzokoek pijaman ikus ez gaitzaten."]],
+  izpi:[["Regalo para Izpi","Cadeau pour Izpi","Izpirentzako oparia"],
+        ["Lleva cono pero no pierde la ilusión. Juguetes, chuches o una cama nueva: tú decides cuánto.","Izpi porte une collerette mais garde le moral. Jouets, friandises ou un nouveau panier : c'est toi qui choisis.","Lepokoa darama baina ilusioa ez du galtzen. Jostailuak, gozokiak edo ohe berri bat: zuk erabaki zenbat."]]
+};
+/* Tres líneas, una por idioma */
+const tri = arr => arr.map((s,i)=>`<span class="l ${LANGS[i]}" lang="${LANGS[i]}">${s}</span>`).join("");
+/* Una línea: "es · fr · eu" */
+const uno = arr => arr.join(" · ");
 
 /* Dibujos inventados para lo que no tiene foto */
 const ILU = {
@@ -479,57 +470,45 @@ const REGALOS = [
 const SIMBOLO = {O:"olentzero",M:"maridomingi",P:"perenoel"};
 const MAX_LIBRE = 500;
 
-let lang = localStorage.getItem("regalos-lang");
-const qLang = new URLSearchParams(location.search).get("lang");
-if (qLang && T[qLang]) lang = qLang;
-if (!T[lang]) { const n=(navigator.language||"es").slice(0,2); lang = T[n] ? n : "es"; }
-
 let saco = {};
 try { saco = JSON.parse(localStorage.getItem("regalos-saco")) || {}; } catch(e) { saco = {}; }
 for (const k of Object.keys(saco)) if (!REGALOS.find(r=>r.id===k)) delete saco[k];
 
 const $ = s => document.querySelector(s);
-const eur = n => (Math.round(n*100)/100).toLocaleString(lang==="fr"?"fr-FR":"es-ES",{maximumFractionDigits:2}) + " €";
-const t = () => T[lang];
+const eur = n => (Math.round(n*100)/100).toLocaleString("es-ES",{maximumFractionDigits:2}) + " €";
 const guardar = () => localStorage.setItem("regalos-saco", JSON.stringify(saco));
 
 function textos(){
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-t]").forEach(el=>{
-    const v = t()[el.dataset.t];
-    if (el.hasAttribute("data-html")) el.innerHTML = v; else el.textContent = v;
-  });
-  document.querySelectorAll(".idiomas button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===lang));
+  document.querySelectorAll("[data-t]").forEach(el=>{ el.innerHTML = tri(T[el.dataset.t]); });
 }
 
 function pintarLista(){
-  const L = t();
   $("#lista").innerHTML = REGALOS.map(r=>{
-    const [nom, desc] = L.items[r.id];
-    const visual = r.img ? `<img src="${r.img}" alt="${nom}" loading="lazy">` : ILU[r.id];
-    const precio = r.precio ? `<span class="precio">${eur(r.precio)}</span>` : `<span class="precio libre">${L.libre}</span>`;
+    const [nom, desc] = ITEMS[r.id];
+    const visual = r.img ? `<img src="${r.img}" alt="${uno(nom)}" loading="lazy">` : ILU[r.id];
+    const precio = r.precio ? `<span class="precio">${eur(r.precio)}</span>` : `<span class="precio libre">${uno(T.libre)}</span>`;
     const dentro = r.id in saco;
+    const txt = dentro ? T.anadido : T.anadir;
     return `<article class="regalo${dentro?" en-saco":""}" data-id="${r.id}">
-      <div class="marco">${visual}${precio}<span class="lazo">${L.enSaco}</span></div>
+      <div class="marco">${visual}${precio}<span class="lazo">✓</span></div>
       <div class="cuerpo">
-        <h3>${nom}</h3>
-        <p class="desc">${desc}</p>
-        <p class="portador"><svg viewBox="0 0 120 160" aria-hidden="true"><use href="#${SIMBOLO[r.trae]}"/></svg>${L["trae"+r.trae]}</p>
-        <button type="button" class="boton" aria-pressed="${dentro}">${dentro?L.anadido:L.anadir}</button>
+        <h3>${tri(nom)}</h3>
+        <p class="desc">${tri(desc)}</p>
+        <div class="portador"><svg viewBox="0 0 120 160" aria-hidden="true"><use href="#${SIMBOLO[r.trae]}"/></svg><span class="quien">${tri(T["trae"+r.trae])}</span></div>
+        <button type="button" class="boton" aria-pressed="${dentro}"><span class="multi">${txt[0]}<small>${txt[1]} · ${txt[2]}</small></span></button>
       </div></article>`;
   }).join("");
 }
 
 function pintarSaco(){
-  const L = t();
   const ids = REGALOS.filter(r=>r.id in saco);
   $("#vacio").hidden = ids.length>0;
   $("#lineas").innerHTML = ids.map(r=>{
     const max = r.precio || MAX_LIBRE;
     return `<li class="linea" data-id="${r.id}">
-      <span class="nom">${L.items[r.id][0]}</span>
-      <button type="button" class="quitar">${L.quitar}</button>
-      <label>${L.aportacion}${r.precio?` <small>(${L.wDe} ${eur(r.precio)})</small>`:""}
+      <span class="nom">${tri(ITEMS[r.id][0])}</span>
+      <button type="button" class="quitar">${uno(T.quitar)}</button>
+      <label><span>${tri(T.aportacion)}${r.precio?`<span class="l">/ ${eur(r.precio)}</span>`:""}</span>
         <span class="cifra"><input type="number" inputmode="decimal" min="1" max="${max}" step="1" value="${saco[r.id]}"><span>€</span></span>
       </label></li>`;
   }).join("");
@@ -543,7 +522,7 @@ function actualizarTotal(){
   $("#total").textContent = eur(tot);
   $("#enviar").disabled = n===0 || tot<=0;
   $("#flotante").classList.toggle("visible", n>0);
-  $("#flotante-txt").textContent = `${t().verSaco} (${n})`;
+  $("#flotante-txt").textContent = `${uno(T.verSaco)} (${n})`;
   $("#flotante-total").textContent = eur(tot);
 }
 
@@ -576,24 +555,20 @@ $("#lineas").addEventListener("change", e=>{
   saco[id] = v; e.target.value = v;
   guardar(); actualizarTotal();
 });
-document.querySelectorAll(".idiomas button").forEach(b=>b.addEventListener("click",()=>{
-  lang = b.dataset.lang; localStorage.setItem("regalos-lang", lang);
-  textos(); pintarLista(); pintarSaco();
-}));
 $("#flotante").addEventListener("click", ()=>$("#saco").scrollIntoView({behavior:"smooth"}));
 
 $("#enviar").addEventListener("click", ()=>{
-  const L = t(), nombre = $("#nombre").value.trim(), msg = $("#mensaje").value.trim();
+  const nombre = $("#nombre").value.trim(), msg = $("#mensaje").value.trim();
   const lineas = REGALOS.filter(r=>r.id in saco).map(r=>{
     const v = saco[r.id];
-    const parte = r.precio && v < r.precio ? ` (${L.wDe} ${eur(r.precio)})` : "";
-    return `• ${L.items[r.id][0]}: ${eur(v)}${parte}`;
+    const parte = r.precio && v < r.precio ? ` (/ ${eur(r.precio)})` : "";
+    return `• ${uno(ITEMS[r.id][0])}: ${eur(v)}${parte}`;
   });
   const texto = [
-    L.wHola, "",
-    nombre ? L.wSoy.replace("{n}", nombre) : L.wSinNombre,
+    "¡Hola! · Coucou ! · Kaixo! Mathi & Iñigo 🎄",
+    ...(nombre ? ["", `— ${nombre}`] : []), "",
     ...lineas, "",
-    `*${L.wTotal}: ${eur(total())}*`,
+    `*Total · Guztira: ${eur(total())}*`,
     ...(msg ? ["", msg] : [])
   ].join("\n");
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
